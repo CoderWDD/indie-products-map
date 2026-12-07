@@ -1,405 +1,672 @@
 {
   "schemaVersion": 1,
   "sourceUrl": "https://github.com/1c7/chinese-independent-developer/blob/master/README.md",
-  "fetchedAt": "2026-11-30T13:40:50.636Z",
-  "updatedAt": "2026-11-30T13:41:13.495Z",
+  "fetchedAt": "2026-12-07T13:26:22.881Z",
+  "updatedAt": "2026-12-07T13:26:38.275Z",
   "counts": {
-    "sourceProjects": 1572,
-    "projects": 2817,
+    "sourceProjects": 1529,
+    "projects": 2946,
     "patterns": 0,
-    "aiAnalyzedProjects": 2167
+    "aiAnalyzedProjects": 2166
   },
   "changes": {
     "added": [
       {
-        "sourceId": "9f41e2e01540",
-        "projectSlug": "qinglu",
+        "sourceId": "51b31b3665a8",
+        "projectSlug": "project-11eba9",
+        "name": "改版清单核对"
+      },
+      {
+        "sourceId": "45a715cac30c",
+        "projectSlug": "my-advent-with-friend",
+        "name": "My Advent With Friend"
+      },
+      {
+        "sourceId": "0d31c4d9f7e3",
+        "projectSlug": "blinna",
+        "name": "Blinna"
+      },
+      {
+        "sourceId": "4c434c2d112b",
+        "projectSlug": "nightledger",
+        "name": "眠迹 NightLedger"
+      },
+      {
+        "sourceId": "e823f9fb07cb",
+        "projectSlug": "nabfox",
+        "name": "Nabfox"
+      },
+      {
+        "sourceId": "448ba0eb244e",
+        "projectSlug": "abc",
+        "name": "ABC创业公司"
+      },
+      {
+        "sourceId": "ae7e5b72c157",
+        "projectSlug": "snowair",
+        "name": "SnowAir"
+      },
+      {
+        "sourceId": "7cfda502152c",
+        "projectSlug": "andee",
+        "name": "Andee"
+      },
+      {
+        "sourceId": "59be3613bf16",
+        "projectSlug": "removetext-video",
+        "name": "RemoveText.video"
+      },
+      {
+        "sourceId": "2b0b0eb4b3c6",
+        "projectSlug": "vps",
+        "name": "VPS 站"
+      },
+      {
+        "sourceId": "69da7010a31d",
+        "projectSlug": "citepeel",
+        "name": "CitePeel"
+      },
+      {
+        "sourceId": "147665df2263",
+        "projectSlug": "censeroot",
+        "name": "根策 CenseRoot 出海算账工具箱"
+      },
+      {
+        "sourceId": "e67263cf22fd",
+        "projectSlug": "editimagetext",
+        "name": "EditImageText"
+      },
+      {
+        "sourceId": "5d17a2725f23",
+        "projectSlug": "lidless",
+        "name": "Lidless"
+      },
+      {
+        "sourceId": "b4c707ba437a",
+        "projectSlug": "everygen-ai-b4c707",
+        "name": "EveryGen AI"
+      },
+      {
+        "sourceId": "88aa47324051",
+        "projectSlug": "civika",
+        "name": "Civika"
+      },
+      {
+        "sourceId": "d4e7a2873b05",
+        "projectSlug": "audio-studio-ai",
+        "name": "Audio Studio AI"
+      },
+      {
+        "sourceId": "026443556815",
+        "projectSlug": "xyutil",
+        "name": "XYUtil 在线工具箱"
+      },
+      {
+        "sourceId": "ac3b26962553",
+        "projectSlug": "ai-agent",
+        "name": "AI Agent 图解指南"
+      },
+      {
+        "sourceId": "ddadb6188721",
+        "projectSlug": "obsidian-theater",
+        "name": "指尖剧场 Obsidian Theater"
+      },
+      {
+        "sourceId": "2005d58c6c01",
+        "projectSlug": "zyyao",
+        "name": "zyyao 人体经络穴位数字化图谱"
+      },
+      {
+        "sourceId": "792877ea7ca3",
+        "projectSlug": "project-350d3e",
+        "name": "千灯专注"
+      },
+      {
+        "sourceId": "ca75ba873a4a",
+        "projectSlug": "project-5a4f88",
+        "name": "命格宇宙"
+      },
+      {
+        "sourceId": "36a19d8e47e3",
+        "projectSlug": "pii-shield",
+        "name": "脱敏盾 PII Shield"
+      },
+      {
+        "sourceId": "4081ca22b2a0",
+        "projectSlug": "2026-n-1",
+        "name": "2026 年终奖避坑 & 裁员 N+1 精算台"
+      },
+      {
+        "sourceId": "fcd00dc123d3",
+        "projectSlug": "reportautofill",
+        "name": "纯离线企业报表自动填充器 ReportAutoFill"
+      },
+      {
+        "sourceId": "f3db7705a07f",
+        "projectSlug": "digiflowery",
+        "name": "Digiflowery"
+      },
+      {
+        "sourceId": "845aac358b01",
+        "projectSlug": "table-cleaner",
+        "name": "table-cleaner 表格清洗小工具"
+      },
+      {
+        "sourceId": "87c0ae053b63",
+        "projectSlug": "emotemaker",
+        "name": "EmoteMaker"
+      },
+      {
+        "sourceId": "bd9aa547a16f",
+        "projectSlug": "klakk",
+        "name": "Klakk"
+      },
+      {
+        "sourceId": "836a64193168",
+        "projectSlug": "project-0e1606",
+        "name": "番薯翻译"
+      },
+      {
+        "sourceId": "d46c86193bf7",
+        "projectSlug": "floatlens",
+        "name": "FloatLens 浮镜"
+      },
+      {
+        "sourceId": "e8abc5631f61",
+        "projectSlug": "poseguide",
+        "name": "POSEGUIDE"
+      },
+      {
+        "sourceId": "317402c91825",
+        "projectSlug": "claradraft",
+        "name": "ClaraDraft"
+      },
+      {
+        "sourceId": "4d055b3ac2b3",
+        "projectSlug": "pro-4d055b",
+        "name": "票汇 Pro"
+      },
+      {
+        "sourceId": "a2dbc6e9ec3c",
+        "projectSlug": "cardcraft",
+        "name": "红薯卡 CardCraft"
+      },
+      {
+        "sourceId": "e7588669e848",
+        "projectSlug": "project-c64511",
+        "name": "常新"
+      },
+      {
+        "sourceId": "2d3042864346",
+        "projectSlug": "days-until-valentine-s-day",
+        "name": "Days Until Valentine's Day"
+      },
+      {
+        "sourceId": "e11001bd6a0e",
+        "projectSlug": "patentgrow",
+        "name": "PatentGrow"
+      },
+      {
+        "sourceId": "89acb20c9dc7",
+        "projectSlug": "beardstyles",
+        "name": "BeardStyles"
+      },
+      {
+        "sourceId": "e2890cd8b3f4",
+        "projectSlug": "project-f736ab",
+        "name": "鸡蛋科学"
+      },
+      {
+        "sourceId": "cdbce4cff675",
+        "projectSlug": "f6",
+        "name": "松鼠截图 F6"
+      },
+      {
+        "sourceId": "8319873053fe",
+        "projectSlug": "project-d286b3",
+        "name": "鼠标在哪里"
+      },
+      {
+        "sourceId": "a8907fc99862",
+        "projectSlug": "project-2762ac",
+        "name": "气球待办"
+      },
+      {
+        "sourceId": "c7ff60e469b1",
+        "projectSlug": "project-6c7c19",
+        "name": "小米许愿棒"
+      },
+      {
+        "sourceId": "3a005156878c",
+        "projectSlug": "project-121443",
+        "name": "会客"
+      },
+      {
+        "sourceId": "e6e4a5eb7409",
+        "projectSlug": "project-c377a3",
+        "name": "蓝鲸录音"
+      },
+      {
+        "sourceId": "14008af943a8",
+        "projectSlug": "project-8da688",
+        "name": "浩宇"
+      },
+      {
+        "sourceId": "a874cd990d22",
+        "projectSlug": "project-f56c1e",
+        "name": "会议价值计算器"
+      },
+      {
+        "sourceId": "21ffc308b7a9",
+        "projectSlug": "wizmade",
+        "name": "Wizmade"
+      },
+      {
+        "sourceId": "8519aa7dcc50",
+        "projectSlug": "pausepace",
+        "name": "PausePace"
+      },
+      {
+        "sourceId": "2e38e83cc4d7",
+        "projectSlug": "improve-my-serve",
+        "name": "Improve My Serve"
+      },
+      {
+        "sourceId": "723d84eb3baa",
+        "projectSlug": "stickers-con-sonido",
+        "name": "Stickers con Sonido"
+      },
+      {
+        "sourceId": "10d95a487771",
+        "projectSlug": "advent-post-club",
+        "name": "Advent Post Club"
+      },
+      {
+        "sourceId": "0cbd5178efd4",
+        "projectSlug": "flowlens",
+        "name": "FlowLens"
+      },
+      {
+        "sourceId": "d7e1c22a9167",
+        "projectSlug": "whatshot",
+        "name": "什么火了 WhatsHot"
+      },
+      {
+        "sourceId": "013c3f9f6fcb",
+        "projectSlug": "project-cbfe31",
+        "name": "梗图网"
+      },
+      {
+        "sourceId": "95adfb81a729",
+        "projectSlug": "duostem",
+        "name": "duostem"
+      },
+      {
+        "sourceId": "64bbd848c98d",
+        "projectSlug": "project-3faa04",
+        "name": "众筹发货成本计算器"
+      },
+      {
+        "sourceId": "a57a59f1b643",
+        "projectSlug": "project-671cd0",
+        "name": "袋码刷题"
+      },
+      {
+        "sourceId": "dfd75ee0d5ee",
+        "projectSlug": "framesprite",
+        "name": "帧灵 FrameSprite"
+      },
+      {
+        "sourceId": "51ed612c6dd6",
+        "projectSlug": "jlpt-read",
+        "name": "JLPT Read"
+      },
+      {
+        "sourceId": "986688e1660c",
+        "projectSlug": "marktruth",
+        "name": "MarkTruth"
+      },
+      {
+        "sourceId": "ad26680ae074",
+        "projectSlug": "eardub",
+        "name": "EarDub"
+      },
+      {
+        "sourceId": "4c86abd7b15b",
+        "projectSlug": "stepcast",
+        "name": "StepCast"
+      },
+      {
+        "sourceId": "950492afb991",
+        "projectSlug": "knovum",
+        "name": "Knovum"
+      },
+      {
+        "sourceId": "08a2dedbb049",
+        "projectSlug": "personalized-songs",
+        "name": "Personalized Songs"
+      },
+      {
+        "sourceId": "f57a4fe771b7",
+        "projectSlug": "santa-call",
+        "name": "Santa Call"
+      },
+      {
+        "sourceId": "ea46978af416",
+        "projectSlug": "chatexhibit",
+        "name": "ChatExhibit"
+      },
+      {
+        "sourceId": "a1d4a9438133",
+        "projectSlug": "gpt-watermark-remover",
+        "name": "GPT Watermark Remover"
+      },
+      {
+        "sourceId": "577abbed7055",
+        "projectSlug": "project-657616",
+        "name": "青龙知序"
+      },
+      {
+        "sourceId": "94660cb12834",
+        "projectSlug": "ayizidian",
+        "name": "阿姨字典（Ayizidian）"
+      },
+      {
+        "sourceId": "379296a74220",
+        "projectSlug": "violin-fingering-sheet-music",
+        "name": "Violin Fingering: Sheet Music"
+      },
+      {
+        "sourceId": "ae1a814c19d3",
+        "projectSlug": "map-animation-studio",
+        "name": "Map Animation Studio"
+      },
+      {
+        "sourceId": "b93faf70055c",
+        "projectSlug": "minimax-h3-image",
+        "name": "MiniMax H3 Image"
+      },
+      {
+        "sourceId": "253684528cae",
+        "projectSlug": "imgstyler",
+        "name": "Imgstyler"
+      },
+      {
+        "sourceId": "b6cc223575f9",
+        "projectSlug": "december-postroom",
+        "name": "December Postroom"
+      },
+      {
+        "sourceId": "d4bcf295a03c",
+        "projectSlug": "nyc-parade-guide",
+        "name": "NYC Parade Guide"
+      },
+      {
+        "sourceId": "402720bba3b0",
+        "projectSlug": "slidefrompdf",
+        "name": "SlideFromPDF"
+      },
+      {
+        "sourceId": "1fe63d84c3d0",
+        "projectSlug": "pdf-1fe63d",
+        "name": "pdf极速转换工具"
+      },
+      {
+        "sourceId": "65b48ae6bb0c",
+        "projectSlug": "project-70a5ea-65b48a",
+        "name": "音频转文字"
+      },
+      {
+        "sourceId": "b0705855978f",
+        "projectSlug": "power-query",
+        "name": "销售日报月报｜Power Query 一键刷新"
+      },
+      {
+        "sourceId": "5130952643e3",
+        "projectSlug": "ziwei-pub",
+        "name": "ziwei.pub"
+      },
+      {
+        "sourceId": "8a6a87742a60",
+        "projectSlug": "project-6ee91d",
+        "name": "翻盘吧"
+      },
+      {
+        "sourceId": "f03f2e58f87d",
+        "projectSlug": "magi-2",
+        "name": "magi-2"
+      },
+      {
+        "sourceId": "0ea39ba075f2",
+        "projectSlug": "equalang",
+        "name": "意扣 Equalang"
+      },
+      {
+        "sourceId": "2e064cc28c58",
+        "projectSlug": "youres-im",
+        "name": "youres.im"
+      },
+      {
+        "sourceId": "1a540fb6729a",
+        "projectSlug": "botstest",
+        "name": "BotsTest"
+      },
+      {
+        "sourceId": "a800431b21aa",
+        "projectSlug": "project-3ab1c1",
+        "name": "小豆实战蓝皮书"
+      },
+      {
+        "sourceId": "6a9234ed2460",
+        "projectSlug": "ai-6a9234",
+        "name": "气泡AI音乐工作台"
+      },
+      {
+        "sourceId": "7791dade13fe",
+        "projectSlug": "project-7ddbbd",
+        "name": "气泡排版"
+      },
+      {
+        "sourceId": "a670b9578dcb",
+        "projectSlug": "settlement-split",
+        "name": "Settlement Split"
+      },
+      {
+        "sourceId": "ed001fa9eda2",
+        "projectSlug": "my-photo-slide-puzzle",
+        "name": "My Photo Slide Puzzle"
+      },
+      {
+        "sourceId": "dc5b5e275c8a",
+        "projectSlug": "taskstick",
+        "name": "Taskstick"
+      },
+      {
+        "sourceId": "10207e2c2211",
+        "projectSlug": "uyo",
+        "name": "Uyo"
+      },
+      {
+        "sourceId": "43a45048fa2a",
+        "projectSlug": "arc-next",
+        "name": "arc-next"
+      },
+      {
+        "sourceId": "a7c5e22ed007",
+        "projectSlug": "ego-space-switcher",
+        "name": "Ego Space Switcher"
+      },
+      {
+        "sourceId": "95b8f4a6438d",
+        "projectSlug": "project-7b7855",
+        "name": "铁板神数公开研究知识库"
+      },
+      {
+        "sourceId": "e02f94ddf8b5",
+        "projectSlug": "amzdl",
+        "name": "AmzDL"
+      },
+      {
+        "sourceId": "41475f8ad43a",
+        "projectSlug": "save-gmail-emails-as-pdf-in-bulk",
+        "name": "Save Gmail Emails as PDF in Bulk"
+      },
+      {
+        "sourceId": "bd385dc8722a",
+        "projectSlug": "shopedown",
+        "name": "ShopEDown"
+      },
+      {
+        "sourceId": "f7ba599aaf38",
+        "projectSlug": "traductor-total",
+        "name": "Traductor Total"
+      },
+      {
+        "sourceId": "e1f626db937d",
+        "projectSlug": "yearbento",
+        "name": "年迹 YearBento"
+      },
+      {
+        "sourceId": "e82dbbb0b1a3",
+        "projectSlug": "word",
+        "name": "批量 Word 通知单"
+      },
+      {
+        "sourceId": "d3ec85fce461",
+        "projectSlug": "zaowu",
+        "name": "造物 ZaoWu"
+      },
+      {
+        "sourceId": "e4eb6d153b04",
+        "projectSlug": "santa-drawer",
+        "name": "Santa Drawer"
+      },
+      {
+        "sourceId": "dfbff390cb91",
+        "projectSlug": "advent-calendar-for-friends",
+        "name": "Advent Calendar for Friends"
+      },
+      {
+        "sourceId": "4f1b5a9e97f5",
+        "projectSlug": "minimax-h3-image-4f1b5a",
+        "name": "Minimax H3 Image"
+      },
+      {
+        "sourceId": "4f2af339e854",
+        "projectSlug": "insfonts",
+        "name": "InsFonts"
+      },
+      {
+        "sourceId": "aa4fc5340a7c",
+        "projectSlug": "project-c3e2ed",
+        "name": "城市制霸"
+      },
+      {
+        "sourceId": "2d12bb88caa4",
+        "projectSlug": "doodle-to-art",
+        "name": "Doodle to Art"
+      },
+      {
+        "sourceId": "46a4ec0d7aff",
+        "projectSlug": "tarotpause",
+        "name": "TarotPause"
+      },
+      {
+        "sourceId": "ebe2036fc04f",
+        "projectSlug": "1",
+        "name": "1驾考 · 科目三模拟灯光"
+      },
+      {
+        "sourceId": "e27dc2855733",
+        "projectSlug": "project-9b1e16",
+        "name": "结算后退款对账"
+      },
+      {
+        "sourceId": "9fe0a981ee6d",
+        "projectSlug": "imov-dev",
+        "name": "imov.dev"
+      },
+      {
+        "sourceId": "cf29c4c3affb",
+        "projectSlug": "vynyo-com",
+        "name": "vynyo.com"
+      },
+      {
+        "sourceId": "71a81588d58f",
+        "projectSlug": "sinmirror",
+        "name": "SinMirror"
+      },
+      {
+        "sourceId": "e3e7ce33b22c",
+        "projectSlug": "image-to-image-ai-pictcraft",
+        "name": "Image to Image AI - PictCraft"
+      },
+      {
+        "sourceId": "d991f9954581",
+        "projectSlug": "huiying",
+        "name": "绘影 HuiYing"
+      },
+      {
+        "sourceId": "44760c42aeef",
+        "projectSlug": "lobbyclip",
+        "name": "LobbyClip"
+      },
+      {
+        "sourceId": "d54f753ac296",
+        "projectSlug": "freeai-go",
+        "name": "FreeAI Go"
+      },
+      {
+        "sourceId": "22542d0ce20f",
+        "projectSlug": "searchvitals",
+        "name": "SearchVitals"
+      },
+      {
+        "sourceId": "e1084b1610f1",
+        "projectSlug": "face-rating-test",
+        "name": "Face Rating Test"
+      },
+      {
+        "sourceId": "c4ffc9682b69",
+        "projectSlug": "qinglu-c4ffc9",
         "name": "轻录 QingLu"
       },
       {
-        "sourceId": "a311cb071ba1",
-        "projectSlug": "common-room",
-        "name": "Common Room 預約平台"
+        "sourceId": "a6e50ddd7b0c",
+        "projectSlug": "jnbox-a6e50d",
+        "name": "锦囊匣（Jnbox）"
       },
       {
-        "sourceId": "f95d9e404a0b",
-        "projectSlug": "lifebadges",
-        "name": "LifeBadges"
+        "sourceId": "37632926b3e4",
+        "projectSlug": "telo-376329",
+        "name": "Telo"
       },
       {
-        "sourceId": "401991b3aa88",
-        "projectSlug": "find-remote-jobs",
-        "name": "Find Remote Jobs"
+        "sourceId": "86ea05c3786b",
+        "projectSlug": "lyncis-86ea05",
+        "name": "灵犀 Lyncis"
       },
       {
-        "sourceId": "6d663411e290",
-        "projectSlug": "pdf-fan",
-        "name": "PDF Fan"
+        "sourceId": "8bcdbb30c902",
+        "projectSlug": "kinetmemory-8bcdbb",
+        "name": "KinetMemory"
       },
       {
-        "sourceId": "c5fbc1c0c4f9",
-        "projectSlug": "project-3ff224",
-        "name": "轻点工具箱"
+        "sourceId": "95f755e8f4ed",
+        "projectSlug": "clasp-focus-95f755",
+        "name": "Clasp Focus"
       },
       {
-        "sourceId": "8bcfba4025b9",
-        "projectSlug": "project-1611d2",
-        "name": "命书"
-      },
-      {
-        "sourceId": "1924a621dec3",
-        "projectSlug": "project-9ce629",
-        "name": "公益影像档案馆"
-      },
-      {
-        "sourceId": "4bf79e869080",
-        "projectSlug": "dere-quiz",
-        "name": "Dere Quiz"
-      },
-      {
-        "sourceId": "521a6b1d907f",
-        "projectSlug": "project-3d099f",
-        "name": "内在星球"
-      },
-      {
-        "sourceId": "c401bbcf745f",
-        "projectSlug": "tokenytab",
-        "name": "TokenyTab"
-      },
-      {
-        "sourceId": "3cfd74c9af79",
-        "projectSlug": "vivida",
-        "name": "Vivida"
-      },
-      {
-        "sourceId": "f994f4859959",
-        "projectSlug": "leise",
-        "name": "Leise"
-      },
-      {
-        "sourceId": "b7645608bfb1",
-        "projectSlug": "project-ab149b",
-        "name": "全局软件计时器"
-      },
-      {
-        "sourceId": "157eb9ab2909",
-        "projectSlug": "qingxiu",
-        "name": "清休 Qingxiu"
-      },
-      {
-        "sourceId": "8e3ea682520e",
-        "projectSlug": "alink-rdp",
-        "name": "ALink RDP"
-      },
-      {
-        "sourceId": "e7bc0342840a",
-        "projectSlug": "alink-pro",
-        "name": "ALink Pro"
-      },
-      {
-        "sourceId": "c7d0d586cd73",
-        "projectSlug": "ipsee",
-        "name": "IPSEE"
-      },
-      {
-        "sourceId": "b72f5cc5abee",
-        "projectSlug": "project-a922a7",
-        "name": "选图汪本机搜图"
-      },
-      {
-        "sourceId": "89d1b3a4f8a3",
-        "projectSlug": "project-3fafdb",
-        "name": "租房合同避坑体检助手"
-      },
-      {
-        "sourceId": "9da727ded16c",
-        "projectSlug": "laborguard",
-        "name": "裁员赔偿精算 LaborGuard"
-      },
-      {
-        "sourceId": "852730a4af8a",
-        "projectSlug": "refundshield",
-        "name": "消费维权 RefundShield"
-      },
-      {
-        "sourceId": "564198d041ed",
-        "projectSlug": "trellis-2",
-        "name": "TRELLIS 2"
-      },
-      {
-        "sourceId": "97861320cf86",
-        "projectSlug": "project-19d5fd",
-        "name": "千流短剧生成预算"
-      },
-      {
-        "sourceId": "08237926b261",
-        "projectSlug": "project-d36006",
-        "name": "会员比比"
-      },
-      {
-        "sourceId": "901000fa80e9",
-        "projectSlug": "pdf-901000",
-        "name": "轻档PDF"
-      },
-      {
-        "sourceId": "071f62dfc913",
-        "projectSlug": "csv",
-        "name": "CSV 两表对账样例"
-      },
-      {
-        "sourceId": "f750374b6492",
-        "projectSlug": "project-a345bc",
-        "name": "出海汇"
-      },
-      {
-        "sourceId": "10a2b900626c",
-        "projectSlug": "loftbound",
-        "name": "Loftbound"
-      },
-      {
-        "sourceId": "a770d139eb06",
-        "projectSlug": "neopan",
-        "name": "NeoPan 网盘批量管理工具"
-      },
-      {
-        "sourceId": "9a0ab670a937",
-        "projectSlug": "vibe-dance-ai",
-        "name": "Vibe Dance AI"
-      },
-      {
-        "sourceId": "3235eb8db166",
-        "projectSlug": "yvd",
-        "name": "YVD"
-      },
-      {
-        "sourceId": "f85ca5769b26",
-        "projectSlug": "paper2pptx",
-        "name": "Paper2PPTX"
-      },
-      {
-        "sourceId": "a9bbbddede40",
-        "projectSlug": "snapstl",
-        "name": "SnapSTL"
-      },
-      {
-        "sourceId": "489d33b1b670",
-        "projectSlug": "fundingarb-radar",
-        "name": "FundingArb Radar"
-      },
-      {
-        "sourceId": "63d94c1177b5",
-        "projectSlug": "frameskiff",
-        "name": "帧舟 FrameSkiff"
-      },
-      {
-        "sourceId": "a8c79fd431a2",
-        "projectSlug": "movemyphoto",
-        "name": "MoveMyPhoto"
-      },
-      {
-        "sourceId": "df7a3c0aeb93",
-        "projectSlug": "ashora",
-        "name": "Ashora"
-      },
-      {
-        "sourceId": "f000e1e2e995",
-        "projectSlug": "mellow",
-        "name": "慢慢 Mellow"
-      },
-      {
-        "sourceId": "b280ff07933a",
-        "projectSlug": "anystitch",
-        "name": "AnyStitch 爱拼长图"
-      },
-      {
-        "sourceId": "ef50e5bf4a84",
-        "projectSlug": "voiceshard",
-        "name": "Voiceshard"
-      },
-      {
-        "sourceId": "4d2156203e81",
-        "projectSlug": "sonicert",
-        "name": "Sonicert"
-      },
-      {
-        "sourceId": "96fba200e81d",
-        "projectSlug": "the-tattoo-generator",
-        "name": "The Tattoo Generator"
-      },
-      {
-        "sourceId": "d8a87aad610e",
-        "projectSlug": "generate-ai-rap-video",
-        "name": "Generate AI Rap Video"
-      },
-      {
-        "sourceId": "c6a5e4c2c3e6",
-        "projectSlug": "handwriting-to-ocr",
-        "name": "Handwriting to OCR"
-      },
-      {
-        "sourceId": "8f8ca72a6faa",
-        "projectSlug": "filewise",
-        "name": "Filewise"
-      },
-      {
-        "sourceId": "adfd46e67b6c",
-        "projectSlug": "shotbox",
-        "name": "Shotbox"
-      },
-      {
-        "sourceId": "f90d8a9a82b6",
-        "projectSlug": "twinsubs",
-        "name": "双语幕 Twinsubs"
-      },
-      {
-        "sourceId": "0d68745c6cba",
-        "projectSlug": "zapthen",
-        "name": "Zapthen"
-      },
-      {
-        "sourceId": "a07ef0e28aa0",
-        "projectSlug": "project-7939e3",
-        "name": "声忆"
-      },
-      {
-        "sourceId": "d46575128678",
-        "projectSlug": "project-6f5088",
-        "name": "活更久"
-      },
-      {
-        "sourceId": "1e09eec92f7d",
-        "projectSlug": "ipocketremote",
-        "name": "口袋遥控器（iPocketRemote）"
-      },
-      {
-        "sourceId": "f51a785a7e27",
-        "projectSlug": "filetrail",
-        "name": "FileTrail"
-      },
-      {
-        "sourceId": "06e504a28e1b",
-        "projectSlug": "tinymast",
-        "name": "TinyMast"
-      },
-      {
-        "sourceId": "774a056d98f4",
-        "projectSlug": "project-91ce24",
-        "name": "百用工具箱"
-      },
-      {
-        "sourceId": "63d75847da8e",
-        "projectSlug": "photo-timestamp",
-        "name": "Photo Timestamp"
-      },
-      {
-        "sourceId": "f066073f8354",
-        "projectSlug": "magi-2-ai",
-        "name": "MAGI 2 AI"
-      },
-      {
-        "sourceId": "d80cf23a2f65",
-        "projectSlug": "emote-resizer",
-        "name": "Emote Resizer"
-      },
-      {
-        "sourceId": "c6513a9b4d5e",
-        "projectSlug": "free-image-merger",
-        "name": "Free Image Merger"
-      },
-      {
-        "sourceId": "e627ff799c98",
-        "projectSlug": "songifted",
-        "name": "Songifted"
-      },
-      {
-        "sourceId": "509f58cb1efc",
-        "projectSlug": "tryonswap",
-        "name": "TryOnSwap"
-      },
-      {
-        "sourceId": "fb937cf479be",
-        "projectSlug": "pawmotif",
-        "name": "PawMotif"
-      },
-      {
-        "sourceId": "5b880e03a54e",
-        "projectSlug": "makeitrap",
-        "name": "MakeItRap"
-      },
-      {
-        "sourceId": "15b11d2bc081",
-        "projectSlug": "flyprint",
-        "name": "航迹 Flyprint"
-      },
-      {
-        "sourceId": "1bd7719c1e01",
-        "projectSlug": "sol-next",
-        "name": "Sol Next"
-      },
-      {
-        "sourceId": "931d84e65190",
-        "projectSlug": "project-cf183c",
-        "name": "今日世界"
-      },
-      {
-        "sourceId": "ad09b80f4d80",
-        "projectSlug": "deerly-baby-tracker-log",
-        "name": "Deerly – Baby Tracker & Log"
-      },
-      {
-        "sourceId": "9ab414520e60",
-        "projectSlug": "pricedog",
-        "name": "PriceDog"
-      },
-      {
-        "sourceId": "d3f8fdaf384b",
-        "projectSlug": "stylefuse",
-        "name": "StyleFuse"
-      },
-      {
-        "sourceId": "b258cba92da1",
-        "projectSlug": "creoart-poster-studio",
-        "name": "CreoArt Poster Studio"
-      },
-      {
-        "sourceId": "e85b6c4bdbe9",
-        "projectSlug": "paintpane",
-        "name": "观画壁纸 Paintpane"
-      },
-      {
-        "sourceId": "14cbf74df3aa",
-        "projectSlug": "spriteskin",
-        "name": "SpriteSkin"
-      },
-      {
-        "sourceId": "397897e197f6",
-        "projectSlug": "ascii-camera",
-        "name": "ASCII Camera"
-      },
-      {
-        "sourceId": "6e617f62ab90",
-        "projectSlug": "xicoclean",
-        "name": "XicoClean"
-      },
-      {
-        "sourceId": "1a5938d29a70",
-        "projectSlug": "ohmyshot",
-        "name": "OhMyShot"
-      },
-      {
-        "sourceId": "7f594c1827e0",
-        "projectSlug": "parkmemo",
-        "name": "泊记 ParkMemo"
-      },
-      {
-        "sourceId": "8f79bb701e57",
-        "projectSlug": "mrr-bench",
-        "name": "MRR Bench"
-      },
+        "sourceId": "4e3b96cf4d91",
+        "projectSlug": "duofolio-4e3b96",
+        "name": "DuoFolio"
+      }
+    ],
+    "removed": [
       {
-        "sourceId": "c729597247e3",
-        "projectSlug": "automd",
-        "name": "AutoMD"
+        "sourceId": "9f41e2e01540",
+        "projectSlug": "qinglu",
+        "name": "轻录 QingLu"
       },
       {
         "sourceId": "0cfb695d1bbf",
@@ -407,162 +674,920 @@
         "name": "锦囊匣（Jnbox）"
       },
       {
-        "sourceId": "e5224c3501ff",
-        "projectSlug": "imagetoprompts",
-        "name": "ImageToPrompts"
+        "sourceId": "6b5c3b147ee7",
+        "projectSlug": "telo",
+        "name": "Telo"
       },
       {
-        "sourceId": "8f6b21ed44c9",
-        "projectSlug": "paychacha",
-        "name": "PayChacha"
+        "sourceId": "d2c14a7f356b",
+        "projectSlug": "lyncis",
+        "name": "灵犀 Lyncis"
       },
       {
-        "sourceId": "3b076120bd2d",
-        "projectSlug": "logoxd",
-        "name": "LogoXD"
+        "sourceId": "b5e9140c51e0",
+        "projectSlug": "kinetmemory",
+        "name": "KinetMemory"
       },
       {
-        "sourceId": "27a1a93032f1",
-        "projectSlug": "stagepeek",
-        "name": "StagePeek"
+        "sourceId": "5b98a636402e",
+        "projectSlug": "clasp-focus",
+        "name": "Clasp Focus"
       },
       {
-        "sourceId": "288922b31c0a",
-        "projectSlug": "english-in-telugu-typing",
-        "name": "English in Telugu Typing"
+        "sourceId": "7b9268905a70",
+        "projectSlug": "duofolio",
+        "name": "DuoFolio"
       },
       {
-        "sourceId": "5c2280ca70e0",
-        "projectSlug": "v2note",
-        "name": "一篇 V2Note"
+        "sourceId": "0d2613fcc42e",
+        "projectSlug": "seedance2",
+        "name": "seedance2"
       },
       {
-        "sourceId": "fc9915929de4",
-        "projectSlug": "project-87ffc0",
-        "name": "圆明园数字复原计划"
+        "sourceId": "fd69443b68f5",
+        "projectSlug": "sipsip-ai",
+        "name": "sipsip.ai"
       },
       {
-        "sourceId": "b79b9aa75349",
-        "projectSlug": "ai-img2img",
-        "name": "AI Img2Img"
+        "sourceId": "fac9d603477a",
+        "projectSlug": "banana-ppt",
+        "name": "banana-PPT"
       },
       {
-        "sourceId": "0b7e43946113",
-        "projectSlug": "project-d27bbb",
-        "name": "刺猬关系"
+        "sourceId": "047a3608df00",
+        "projectSlug": "yizhan-club",
+        "name": "yizhan.club"
       },
       {
-        "sourceId": "f12ce48f8c8a",
-        "projectSlug": "project-401889",
-        "name": "小猫陪你"
+        "sourceId": "020594be92d8",
+        "projectSlug": "streamwindow",
+        "name": "StreamWindow"
       },
       {
-        "sourceId": "eb4e43ce1c7c",
-        "projectSlug": "justmarkdown",
-        "name": "JustMarkdown"
+        "sourceId": "a59d04a6b3c3",
+        "projectSlug": "ticktot",
+        "name": "TickTot"
       },
       {
-        "sourceId": "de133fd93091",
-        "projectSlug": "web2md",
-        "name": "Web2MD"
+        "sourceId": "1723c3228787",
+        "projectSlug": "meetspot",
+        "name": "MeetSpot 聚点"
       },
       {
-        "sourceId": "4c86f9493c4e",
-        "projectSlug": "inplain",
-        "name": "Inplain"
+        "sourceId": "f74643878433",
+        "projectSlug": "ai-amazing",
+        "name": "AI Amazing"
       },
       {
-        "sourceId": "a7b6302f7ad7",
-        "projectSlug": "hearl",
-        "name": "Hearl"
+        "sourceId": "37f86df2dc35",
+        "projectSlug": "bili-music",
+        "name": "bili-music"
       },
       {
-        "sourceId": "8f743f9ac78e",
-        "projectSlug": "alphasift",
-        "name": "AlphaSift 公开选股与胜率看板"
+        "sourceId": "5eb648c6564d",
+        "projectSlug": "agents-sandbox",
+        "name": "Agents Sandbox"
       },
       {
-        "sourceId": "57bb6aad3fb6",
-        "projectSlug": "pik",
-        "name": "Pik"
+        "sourceId": "321401105ddf",
+        "projectSlug": "word-counter",
+        "name": "Word Counter - 字数统计工具"
       },
       {
-        "sourceId": "712e2a8e082e",
-        "projectSlug": "rake",
-        "name": "Rake"
+        "sourceId": "c7cce79a3cf5",
+        "projectSlug": "beautyface-ai",
+        "name": "Beautyface AI"
       },
       {
-        "sourceId": "16117ebcfd6a",
-        "projectSlug": "removebackground-me",
-        "name": "removebackground.me"
+        "sourceId": "f67d2ca821ef",
+        "projectSlug": "ai-onekit",
+        "name": "AI Onekit"
       },
       {
-        "sourceId": "9ab5dbd741ef",
-        "projectSlug": "bulkimggenerator",
-        "name": "BulkImgGenerator"
+        "sourceId": "84c562dcfea7",
+        "projectSlug": "gemini-watermark-remover",
+        "name": "Gemini Watermark remover"
       },
       {
-        "sourceId": "ceb93e46d499",
-        "projectSlug": "to-any-ai-ai",
-        "name": "To Any AI（万物生AI）"
+        "sourceId": "c3a32fbf97fa",
+        "projectSlug": "x-downloader",
+        "name": "x downloader"
       },
       {
-        "sourceId": "9b8504b59725",
-        "projectSlug": "tingmu",
-        "name": "听幕 Tingmu"
+        "sourceId": "9c4525fcde98",
+        "projectSlug": "clarioxis",
+        "name": "Clarioxis"
       },
       {
-        "sourceId": "ae587f207180",
-        "projectSlug": "morsecove",
-        "name": "Morsecove"
+        "sourceId": "475a8c56e757",
+        "projectSlug": "project-2f23ee",
+        "name": "页面直达"
       },
       {
-        "sourceId": "7d7ea06a1272",
-        "projectSlug": "troop-benefits",
-        "name": "Troop Benefits"
+        "sourceId": "170b435c52a1",
+        "projectSlug": "lyria-3-pro",
+        "name": "Lyria 3 Pro"
       },
       {
-        "sourceId": "cccc35f29c49",
-        "projectSlug": "flowvoice",
-        "name": "FlowVoice 流声"
+        "sourceId": "91262728174f",
+        "projectSlug": "indieai-directory",
+        "name": "IndieAI Directory"
       },
       {
-        "sourceId": "9ca8ebe24ceb",
-        "projectSlug": "image2ai",
-        "name": "Image2AI"
+        "sourceId": "9475a1e3971e",
+        "projectSlug": "image-to-3d",
+        "name": "Image To 3D"
       },
       {
-        "sourceId": "8b7bf7a93a16",
-        "projectSlug": "project-325aeb",
-        "name": "熊炼训练记录"
+        "sourceId": "944e1a59c733",
+        "projectSlug": "ai-family-photo-generator",
+        "name": "AI Family Photo Generator"
       },
       {
-        "sourceId": "141d5bbc939e",
-        "projectSlug": "project-a0deac",
-        "name": "微言表单"
+        "sourceId": "5cb8aef4dec3",
+        "projectSlug": "anycoding",
+        "name": "Anycoding"
       },
       {
-        "sourceId": "edbc31c731a5",
-        "projectSlug": "project-cf57c5",
-        "name": "转山共行"
+        "sourceId": "e7f035d94bfc",
+        "projectSlug": "mee-manga-translator",
+        "name": "Mee Manga Translator"
       },
       {
-        "sourceId": "ec2ab643ebe1",
-        "projectSlug": "hskwin",
-        "name": "HSKWin"
+        "sourceId": "f540da2ae226",
+        "projectSlug": "devintro-2-0",
+        "name": "DevIntro 2.0"
       },
       {
-        "sourceId": "71c37ebfd050",
-        "projectSlug": "openfmv",
-        "name": "OpenFMV"
+        "sourceId": "43cfb212bd27",
+        "projectSlug": "nano-banana-2-pro",
+        "name": "Nano Banana 2 Pro"
       },
       {
-        "sourceId": "ad0c3e68dd30",
-        "projectSlug": "cv-cm-ad0c3e",
-        "name": "cv.cm 免费测试"
-      }
-    ],
-    "removed": [
+        "sourceId": "d6a085520769",
+        "projectSlug": "markdowntoword-pro",
+        "name": "MarkdownToWord.pro"
+      },
+      {
+        "sourceId": "e47c82d7fc61",
+        "projectSlug": "markdownconverter-pro",
+        "name": "MarkdownConverter.pro"
+      },
+      {
+        "sourceId": "5006b752e346",
+        "projectSlug": "dory",
+        "name": "Dory"
+      },
+      {
+        "sourceId": "c5672a562cd8",
+        "projectSlug": "teslyr",
+        "name": "TesLyr"
+      },
+      {
+        "sourceId": "99950df3921d",
+        "projectSlug": "uni-1",
+        "name": "UNI-1"
+      },
+      {
+        "sourceId": "f46b8691383c",
+        "projectSlug": "thumbnailmaker",
+        "name": "ThumbnailMaker"
+      },
+      {
+        "sourceId": "4fac5ebe2727",
+        "projectSlug": "ideafit",
+        "name": "IdeaFit"
+      },
+      {
+        "sourceId": "79e32f2e8ecc",
+        "projectSlug": "gingiris-growth-tools",
+        "name": "Gingiris Growth Tools"
+      },
+      {
+        "sourceId": "6885d8d7ee00",
+        "projectSlug": "tooluck-org",
+        "name": "Tooluck.org"
+      },
+      {
+        "sourceId": "64297c4dc308",
+        "projectSlug": "openilink-hub",
+        "name": "OpeniLink Hub"
+      },
+      {
+        "sourceId": "7c970d75f610",
+        "projectSlug": "ltools",
+        "name": "LTools"
+      },
+      {
+        "sourceId": "da4d3467ec48",
+        "projectSlug": "project-c93424",
+        "name": "工具导航站"
+      },
+      {
+        "sourceId": "6db01285f35e",
+        "projectSlug": "qwen-image-edit",
+        "name": "Qwen Image Edit"
+      },
+      {
+        "sourceId": "7d2eda336194",
+        "projectSlug": "isnapture",
+        "name": "iSnapture"
+      },
+      {
+        "sourceId": "297c63fe962e",
+        "projectSlug": "videoflux",
+        "name": "VideoFlux"
+      },
+      {
+        "sourceId": "2ca3a5be5856",
+        "projectSlug": "picspeak",
+        "name": "PicSpeak"
+      },
+      {
+        "sourceId": "0996099c8427",
+        "projectSlug": "movart-ai",
+        "name": "Movart.ai"
+      },
+      {
+        "sourceId": "806a15909bc2",
+        "projectSlug": "livetalk-translate",
+        "name": "LiveTalk Translate"
+      },
+      {
+        "sourceId": "7b630dff0410",
+        "projectSlug": "matchmytype",
+        "name": "MatchMyType"
+      },
+      {
+        "sourceId": "622e778ca26c",
+        "projectSlug": "chatbyok-com",
+        "name": "ChatBYOK.com"
+      },
+      {
+        "sourceId": "743e5716f654",
+        "projectSlug": "cchub",
+        "name": "CCHub"
+      },
+      {
+        "sourceId": "9020898f103b",
+        "projectSlug": "project-2a6067",
+        "name": "订阅宝"
+      },
+      {
+        "sourceId": "edbea49b4089",
+        "projectSlug": "project-c57bc3",
+        "name": "重要日子"
+      },
+      {
+        "sourceId": "f95855cdb4ac",
+        "projectSlug": "reelsmakerai",
+        "name": "ReelsMakerAI"
+      },
+      {
+        "sourceId": "95cde34632d5",
+        "projectSlug": "scriptmind",
+        "name": "ScriptMind"
+      },
+      {
+        "sourceId": "b5d280288032",
+        "projectSlug": "project-9f633c",
+        "name": "漫游中国指南"
+      },
+      {
+        "sourceId": "9d9dfbec7cb2",
+        "projectSlug": "readmenuai",
+        "name": "ReadMenuAi"
+      },
+      {
+        "sourceId": "b3359113b610",
+        "projectSlug": "snapimg",
+        "name": "SnapImg"
+      },
+      {
+        "sourceId": "31d76fcf2185",
+        "projectSlug": "whitescreen-space",
+        "name": "WhiteScreen.Space"
+      },
+      {
+        "sourceId": "3683ab38bdc7",
+        "projectSlug": "voice-to-instrument",
+        "name": "Voice to Instrument"
+      },
+      {
+        "sourceId": "b0d5fb95592b",
+        "projectSlug": "mydirs",
+        "name": "Mydirs"
+      },
+      {
+        "sourceId": "9274fba4c7d0",
+        "projectSlug": "cat-names",
+        "name": "cat names"
+      },
+      {
+        "sourceId": "9ed2b7af929e",
+        "projectSlug": "socialplugarchive-com",
+        "name": "socialplugarchive.com"
+      },
+      {
+        "sourceId": "e9062d609a27",
+        "projectSlug": "extension",
+        "name": "Extension聚合平台"
+      },
+      {
+        "sourceId": "172f7c1ae2f3",
+        "projectSlug": "photo-animate-ai",
+        "name": "Photo Animate AI"
+      },
+      {
+        "sourceId": "2611eb38d69e",
+        "projectSlug": "imageminify",
+        "name": "ImageMinify"
+      },
+      {
+        "sourceId": "3e4a5b200342",
+        "projectSlug": "mpeg-to-mp3",
+        "name": "mpeg to mp3"
+      },
+      {
+        "sourceId": "b0f55793909a",
+        "projectSlug": "wmhub",
+        "name": "WMHub"
+      },
+      {
+        "sourceId": "076882cdf3af",
+        "projectSlug": "parseword",
+        "name": "Parseword"
+      },
+      {
+        "sourceId": "69be99d9888c",
+        "projectSlug": "deep-nostalgia-ai",
+        "name": "Deep Nostalgia AI"
+      },
+      {
+        "sourceId": "01924f5d6721",
+        "projectSlug": "hagicode",
+        "name": "Hagicode"
+      },
+      {
+        "sourceId": "c20382ab8d17",
+        "projectSlug": "project-f0a267",
+        "name": "地理占星工具"
+      },
+      {
+        "sourceId": "df66248be8d8",
+        "projectSlug": "bookletai-df6624",
+        "name": "BookletAI"
+      },
+      {
+        "sourceId": "a3a92e1606c1",
+        "projectSlug": "image-to-video-ai",
+        "name": "Image to Video AI"
+      },
+      {
+        "sourceId": "178489445885",
+        "projectSlug": "markdown-to-pdf-bot",
+        "name": "Markdown to PDF Bot"
+      },
+      {
+        "sourceId": "d5eefd46f909",
+        "projectSlug": "kling-motion-control",
+        "name": "Kling Motion Control"
+      },
+      {
+        "sourceId": "0f093bb94b02",
+        "projectSlug": "maclaunchpads-macos-26",
+        "name": "macLaunchpads macOS 26 的最佳启动台替代品"
+      },
+      {
+        "sourceId": "e3aec778a2a7",
+        "projectSlug": "outfitswap-studio",
+        "name": "OutfitSwap Studio"
+      },
+      {
+        "sourceId": "cd7fd2b8bc0e",
+        "projectSlug": "vibe-video",
+        "name": "Vibe Video"
+      },
+      {
+        "sourceId": "3bffc3c20d01",
+        "projectSlug": "project-196e11",
+        "name": "红糖云服"
+      },
+      {
+        "sourceId": "cd407a56a92e",
+        "projectSlug": "ai-lipsync",
+        "name": "AI LipSync"
+      },
+      {
+        "sourceId": "df66248be8d8",
+        "projectSlug": "bookletai-df6624",
+        "name": "BookletAI"
+      },
+      {
+        "sourceId": "97102aec0a74",
+        "projectSlug": "project-dfc594",
+        "name": "表极客手表应用商店"
+      },
+      {
+        "sourceId": "a801c08105f9",
+        "projectSlug": "fillpdffromexcel",
+        "name": "FillPDFfromExcel"
+      },
+      {
+        "sourceId": "e90f9062fb50",
+        "projectSlug": "kling",
+        "name": "kling"
+      },
+      {
+        "sourceId": "c2b1aaf129f2",
+        "projectSlug": "tradesignal",
+        "name": "交易信标 | TradeSignal"
+      },
+      {
+        "sourceId": "3639a871af7e",
+        "projectSlug": "ai-3639a8",
+        "name": "AI 产品全球发布行动指南"
+      },
+      {
+        "sourceId": "d99a73d6690e",
+        "projectSlug": "b2b",
+        "name": "B2B 产品增长指南"
+      },
+      {
+        "sourceId": "875fec319260",
+        "projectSlug": "project-aba235",
+        "name": "开源项目发布整合营销手册"
+      },
+      {
+        "sourceId": "e4482e7b70ff",
+        "projectSlug": "maketimestamp",
+        "name": "MakeTimestamp"
+      },
+      {
+        "sourceId": "d7064a520363",
+        "projectSlug": "videodance",
+        "name": "Videodance"
+      },
+      {
+        "sourceId": "4fb4b580e48f",
+        "projectSlug": "twittetize",
+        "name": "twittetize"
+      },
+      {
+        "sourceId": "c614349dbb1e",
+        "projectSlug": "saastool-site",
+        "name": "SaaSTool.site"
+      },
+      {
+        "sourceId": "92fda19a0806",
+        "projectSlug": "aitrendingprompt",
+        "name": "AITrendingPrompt"
+      },
+      {
+        "sourceId": "fac68351373a",
+        "projectSlug": "emojifinder-cc",
+        "name": "EmojiFinder.cc"
+      },
+      {
+        "sourceId": "29592502d02e",
+        "projectSlug": "pixalice",
+        "name": "Pixalice"
+      },
+      {
+        "sourceId": "e091cc1bba69",
+        "projectSlug": "rhythm",
+        "name": "Rhythm (聆声)"
+      },
+      {
+        "sourceId": "0cb205a68de1",
+        "projectSlug": "nano-banana-2",
+        "name": "Nano Banana 2"
+      },
+      {
+        "sourceId": "5f59f6ab472b",
+        "projectSlug": "nano-banana2",
+        "name": "nano banana2"
+      },
+      {
+        "sourceId": "2c6ff109b4e6",
+        "projectSlug": "aihugvideo-app",
+        "name": "aihugvideo.app"
+      },
+      {
+        "sourceId": "6ebe6a9e7d17",
+        "projectSlug": "sonicker-6ebe6a",
+        "name": "Sonicker"
+      },
+      {
+        "sourceId": "3da8c4937316",
+        "projectSlug": "nano-banana-ai",
+        "name": "Nano Banana AI"
+      },
+      {
+        "sourceId": "4d5be0ce4861",
+        "projectSlug": "shopai",
+        "name": "ShopAI"
+      },
+      {
+        "sourceId": "955115be1da5",
+        "projectSlug": "seedance-2-pro",
+        "name": "Seedance 2 Pro"
+      },
+      {
+        "sourceId": "64914e39348e",
+        "projectSlug": "speakoala",
+        "name": "Speakoala"
+      },
+      {
+        "sourceId": "121c992ff32b",
+        "projectSlug": "dingtou-app",
+        "name": "DingTou APP"
+      },
+      {
+        "sourceId": "c5d1bc1f1700",
+        "projectSlug": "project-0bd7f8",
+        "name": "打字鸭"
+      },
+      {
+        "sourceId": "e1e05673bb1a",
+        "projectSlug": "memotune",
+        "name": "MemoTune"
+      },
+      {
+        "sourceId": "6ebe6a9e7d17",
+        "projectSlug": "sonicker-6ebe6a",
+        "name": "Sonicker"
+      },
+      {
+        "sourceId": "a34cc5f70335",
+        "projectSlug": "un",
+        "name": "UN招聘网"
+      },
+      {
+        "sourceId": "5fd4c1f64168",
+        "projectSlug": "seadance-2-0-ai",
+        "name": "Seadance 2.0 AI"
+      },
+      {
+        "sourceId": "0a2c3160f1b1",
+        "projectSlug": "leafresume",
+        "name": "LeafResume"
+      },
+      {
+        "sourceId": "d87cfd87e867",
+        "projectSlug": "pinpoint-answer-today",
+        "name": "Pinpoint Answer Today"
+      },
+      {
+        "sourceId": "6e54152a8b4c",
+        "projectSlug": "svgview",
+        "name": "SVGView"
+      },
+      {
+        "sourceId": "271a7411d563",
+        "projectSlug": "newtool-site",
+        "name": "NewTool.site"
+      },
+      {
+        "sourceId": "a5fe49af7559",
+        "projectSlug": "kidblocker",
+        "name": "KidBlocker"
+      },
+      {
+        "sourceId": "61bd385a34a3",
+        "projectSlug": "gliss",
+        "name": "Gliss"
+      },
+      {
+        "sourceId": "b59dde1b9d5c",
+        "projectSlug": "download-pilot",
+        "name": "Download Pilot - 自动整理下载 + 智能命名插件"
+      },
+      {
+        "sourceId": "f9532698b475",
+        "projectSlug": "reloop-ai-ios",
+        "name": "Reloop - AI 转录英语，日语，韩语，法语，德语等(iOS)"
+      },
+      {
+        "sourceId": "7f75315e5250",
+        "projectSlug": "facefinder",
+        "name": "FaceFinder"
+      },
+      {
+        "sourceId": "3e21b34c8799",
+        "projectSlug": "seadance-ai",
+        "name": "Seadance AI"
+      },
+      {
+        "sourceId": "2d023f6604a9",
+        "projectSlug": "project-96d889",
+        "name": "粵語拼音網"
+      },
+      {
+        "sourceId": "beb93f09cbda",
+        "projectSlug": "motionseed",
+        "name": "MotionSeed"
+      },
+      {
+        "sourceId": "418258fb11ec",
+        "projectSlug": "graffiti-generator",
+        "name": "Graffiti Generator"
+      },
+      {
+        "sourceId": "5c22e6e081ac",
+        "projectSlug": "floatmemo",
+        "name": "FloatMemo 状态栏小本本"
+      },
+      {
+        "sourceId": "8d76ee949c14",
+        "projectSlug": "novaimage",
+        "name": "NovaImage"
+      },
+      {
+        "sourceId": "d5813762e1fd",
+        "projectSlug": "seedance-2-0-d58137",
+        "name": "Seedance 2.0"
+      },
+      {
+        "sourceId": "758b00fd50dc",
+        "projectSlug": "steamvai-758b00",
+        "name": "steamvai"
+      },
+      {
+        "sourceId": "6301f31f4a1d",
+        "projectSlug": "omniconvert",
+        "name": "OmniConvert"
+      },
+      {
+        "sourceId": "66c2e99cbcea",
+        "projectSlug": "groask",
+        "name": "GroAsk"
+      },
+      {
+        "sourceId": "758b00fd50dc",
+        "projectSlug": "steamvai-758b00",
+        "name": "steamvai"
+      },
+      {
+        "sourceId": "33a3d289d4e2",
+        "projectSlug": "cookllm",
+        "name": "CookLLM"
+      },
+      {
+        "sourceId": "f39b609864d4",
+        "projectSlug": "seedance-2-0-video",
+        "name": "Seedance 2.0 Video"
+      },
+      {
+        "sourceId": "120fdc4d6dc3",
+        "projectSlug": "imagedescriber",
+        "name": "ImageDescriber"
+      },
+      {
+        "sourceId": "39baed2b5176",
+        "projectSlug": "seedance-2-0-39baed",
+        "name": "Seedance 2.0"
+      },
+      {
+        "sourceId": "ab440dec8c5c",
+        "projectSlug": "visionchat-app",
+        "name": "visionchat.app"
+      },
+      {
+        "sourceId": "795c6446294f",
+        "projectSlug": "print-pdf-tool",
+        "name": "Print PDF Tool"
+      },
+      {
+        "sourceId": "e02c9f75fedc",
+        "projectSlug": "storyship",
+        "name": "Storyship"
+      },
+      {
+        "sourceId": "e342f791b020",
+        "projectSlug": "video-watermark-remover",
+        "name": "Video watermark remover"
+      },
+      {
+        "sourceId": "3fa26d05b08a",
+        "projectSlug": "create-a-caricature-of-me",
+        "name": "Create a Caricature of Me"
+      },
+      {
+        "sourceId": "618fa8cbd657",
+        "projectSlug": "seedance2-0",
+        "name": "seedance2.0"
+      },
+      {
+        "sourceId": "c3fdbb1f91ef",
+        "projectSlug": "openclaw-skills",
+        "name": "OpenClaw Skills"
+      },
+      {
+        "sourceId": "370c87c768a3",
+        "projectSlug": "heic-jpg",
+        "name": "HEIC转JPG"
+      },
+      {
+        "sourceId": "84bcb2e813f7",
+        "projectSlug": "hide-reader",
+        "name": "Hide Reader (微软商店链接)"
+      },
+      {
+        "sourceId": "f33eca6d1bef",
+        "projectSlug": "yt2sub-youtube",
+        "name": "YT2Sub - YouTube 字幕提取下载工具"
+      },
+      {
+        "sourceId": "443f6e9dec69",
+        "projectSlug": "owl",
+        "name": "Owl 猫头鹰"
+      },
+      {
+        "sourceId": "5336a3b82675",
+        "projectSlug": "fluxchat",
+        "name": "fluxchat"
+      },
+      {
+        "sourceId": "1e71e7da8c82",
+        "projectSlug": "ai-1e71e7",
+        "name": "AI人生系统"
+      },
+      {
+        "sourceId": "d515966297ee",
+        "projectSlug": "nng",
+        "name": "NNG"
+      },
+      {
+        "sourceId": "c9881bfed378",
+        "projectSlug": "appiconkitchen",
+        "name": "AppIconKitchen"
+      },
+      {
+        "sourceId": "8efa5f2332b0",
+        "projectSlug": "project-1b1aee",
+        "name": "家电耗电量计算器"
+      },
+      {
+        "sourceId": "f566cb7a6a62",
+        "projectSlug": "us-address-generator-f566cb",
+        "name": "US Address Generator"
+      },
+      {
+        "sourceId": "816f80cb7f0a",
+        "projectSlug": "takescreen",
+        "name": "TakeScreen"
+      },
+      {
+        "sourceId": "f566cb7a6a62",
+        "projectSlug": "us-address-generator-f566cb",
+        "name": "US Address Generator"
+      },
+      {
+        "sourceId": "4f2f24958f88",
+        "projectSlug": "moyea-streaming-video-recorder",
+        "name": "Moyea Streaming Video Recorder"
+      },
+      {
+        "sourceId": "5c3b73e4418b",
+        "projectSlug": "picturekit",
+        "name": "PictureKit"
+      },
+      {
+        "sourceId": "3ac6377bc16d",
+        "projectSlug": "translategemmabot",
+        "name": "TranslateGemmaBot"
+      },
+      {
+        "sourceId": "b56d9d8ee51f",
+        "projectSlug": "osint-tools",
+        "name": "OSINT Tools"
+      },
+      {
+        "sourceId": "6564ed3e64f1",
+        "projectSlug": "upx-cli",
+        "name": "upx-cli"
+      },
+      {
+        "sourceId": "8aaf4c434e96",
+        "projectSlug": "heic-to-png",
+        "name": "Heic To Png"
+      },
+      {
+        "sourceId": "6d8b322ad6ca",
+        "projectSlug": "cutewallpaper-site",
+        "name": "CuteWallpaper.site"
+      },
+      {
+        "sourceId": "32a3c7aac913",
+        "projectSlug": "ai-just-better",
+        "name": "AI Just Better"
+      },
+      {
+        "sourceId": "fa32fa496152",
+        "projectSlug": "onelook",
+        "name": "OneLook"
+      },
+      {
+        "sourceId": "c34fac585e6b",
+        "projectSlug": "sam-3d",
+        "name": "SAM 3D"
+      },
+      {
+        "sourceId": "ed9ea70c7683",
+        "projectSlug": "2d-3d",
+        "name": "2d & 3d 文件格式转换器"
+      },
+      {
+        "sourceId": "c1cc2ae248eb",
+        "projectSlug": "dicom-to-stl",
+        "name": "dicom to stl"
+      },
+      {
+        "sourceId": "f70e3027d182",
+        "projectSlug": "hunt0-ship-early-hunt-early",
+        "name": "HUNT0 - Ship Early. Hunt Early"
+      },
+      {
+        "sourceId": "00bfc939cd70",
+        "projectSlug": "agent-claude-code-skills",
+        "name": "Agent – Claude Code skills 精选导航站"
+      },
+      {
+        "sourceId": "b87e657740c4",
+        "projectSlug": "fastscribe",
+        "name": "FastScribe"
+      },
+      {
+        "sourceId": "864e6cf47eef",
+        "projectSlug": "mp3-to-text-txt-srt-converter",
+        "name": "MP3 to Text, TXT & SRT Converter"
+      },
+      {
+        "sourceId": "5e6c01d0358b",
+        "projectSlug": "xiustore",
+        "name": "XiuStore"
+      },
+      {
+        "sourceId": "c31b37172ddb",
+        "projectSlug": "openmontage-drama-studio",
+        "name": "OpenMontage Drama Studio"
+      },
+      {
+        "sourceId": "b5ceb65c91f0",
+        "projectSlug": "easegen",
+        "name": "EaseGen"
+      },
+      {
+        "sourceId": "7589f21bc1c1",
+        "projectSlug": "htmlshare",
+        "name": "HTMLShare"
+      },
+      {
+        "sourceId": "8681ac6d05ce",
+        "projectSlug": "project-70d754",
+        "name": "夸夸跨境"
+      },
+      {
+        "sourceId": "1fd0e64fd168",
+        "projectSlug": "cocodot-llm",
+        "name": "cocodot LLM 降智检测"
+      },
+      {
+        "sourceId": "4da7e4b92ebf",
+        "projectSlug": "ai-4da7e4",
+        "name": "AI快站模型质量检测"
+      },
+      {
+        "sourceId": "9445ef88677e",
+        "projectSlug": "project-90ede3",
+        "name": "大字白板"
+      },
+      {
+        "sourceId": "722c18b60a6e",
+        "projectSlug": "ai-722c18",
+        "name": "AI 小说作家"
+      },
+      {
+        "sourceId": "ba151e96be84",
+        "projectSlug": "invoice-downloader",
+        "name": "Invoice Downloader"
+      },
+      {
+        "sourceId": "3f497ded6afa",
+        "projectSlug": "beav",
+        "name": "Beav"
+      },
+      {
+        "sourceId": "d416892676aa",
+        "projectSlug": "gptgeminigrok-ai",
+        "name": "GPTGeminiGrok.AI"
+      },
+      {
+        "sourceId": "07b02d40c688",
+        "projectSlug": "seedance-2-0",
+        "name": "Seedance 2.0"
+      },
       {
         "sourceId": "79139dbadbb3",
         "projectSlug": "project-70a5ea",
@@ -1049,504 +2074,14 @@
         "name": "LearnFlux"
       },
       {
-        "sourceId": "26f4f0bf3a2a",
-        "projectSlug": "ai-voice-cloning",
-        "name": "AI Voice Cloning"
-      },
-      {
-        "sourceId": "ba25769b234b",
-        "projectSlug": "humanizadordeia-app",
-        "name": "Humanizadordeia.app"
-      },
-      {
-        "sourceId": "6df69c18c598",
-        "projectSlug": "demo2apk",
-        "name": "Demo2APK"
-      },
-      {
-        "sourceId": "361fc9b6d3ef",
-        "projectSlug": "musci-361fc9",
-        "name": "musci"
-      },
-      {
-        "sourceId": "a571d9c5364c",
-        "projectSlug": "videobackgroundremover",
-        "name": "videobackgroundremover"
-      },
-      {
-        "sourceId": "48d3ff8181b2",
-        "projectSlug": "address-generator",
-        "name": "Address Generator"
-      },
-      {
-        "sourceId": "6ebc1779494a",
-        "projectSlug": "project-2d7bc4",
-        "name": "云文档查找工具"
-      },
-      {
-        "sourceId": "b6bed7a216db",
-        "projectSlug": "ai-b6bed7",
-        "name": "小红书笔记AI生成"
-      },
-      {
-        "sourceId": "2d5dfb765c76",
-        "projectSlug": "launchsaas-org",
-        "name": "launchsaas.org"
-      },
-      {
-        "sourceId": "a5d731b63dae",
-        "projectSlug": "ai-excel-translator",
-        "name": "AI Excel Translator"
-      },
-      {
-        "sourceId": "5f478caff874",
-        "projectSlug": "songguru-ai",
-        "name": "SongGuru.AI"
-      },
-      {
-        "sourceId": "b58969f61ff4",
-        "projectSlug": "promptgather",
-        "name": "PromptGather"
-      },
-      {
-        "sourceId": "e48113f0dcce",
-        "projectSlug": "checkaibots",
-        "name": "CheckAIBots"
-      },
-      {
-        "sourceId": "ca8f5e4668fe",
-        "projectSlug": "csvtoany",
-        "name": "CSVtoAny"
-      },
-      {
-        "sourceId": "170bf373ba6e",
-        "projectSlug": "project-3aff6b",
-        "name": "随身小记"
-      },
-      {
-        "sourceId": "1b1867c56181",
-        "projectSlug": "story-generator",
-        "name": "Story Generator"
-      },
-      {
-        "sourceId": "75d4fa4af713",
-        "projectSlug": "paperprint",
-        "name": "PaperPrint"
-      },
-      {
-        "sourceId": "d1626eac1979",
-        "projectSlug": "e-ink",
-        "name": "E-ink"
-      },
-      {
-        "sourceId": "d531b8a74428",
-        "projectSlug": "showmebestai",
-        "name": "ShowMeBestAI"
-      },
-      {
-        "sourceId": "a4816714eab0",
-        "projectSlug": "deepsong-ai",
-        "name": "DeepSong AI"
-      },
-      {
-        "sourceId": "a7a13ccf466a",
-        "projectSlug": "appicongenerator",
-        "name": "AppIconGenerator"
-      },
-      {
-        "sourceId": "a810c2b63fbd",
-        "projectSlug": "sora2-api",
-        "name": "sora2 api"
-      },
-      {
-        "sourceId": "fbec2bc164f7",
-        "projectSlug": "veriia-detector-de-ia",
-        "name": "VeriIA | Detector de ia"
-      },
-      {
-        "sourceId": "954299db87fc",
-        "projectSlug": "modern-mermaid",
-        "name": "Modern Mermaid"
-      },
-      {
-        "sourceId": "16586e4797f8",
-        "projectSlug": "trendhub",
-        "name": "Trendhub"
-      },
-      {
-        "sourceId": "4286bc0db829",
-        "projectSlug": "voyagard",
-        "name": "Voyagard"
-      },
-      {
-        "sourceId": "6a2b5e2265c0",
-        "projectSlug": "project-099326",
-        "name": "优秀同传"
-      },
-      {
-        "sourceId": "6ebe202530cd",
-        "projectSlug": "ltx2",
-        "name": "ltx2"
-      },
-      {
-        "sourceId": "99584768ea02",
-        "projectSlug": "zerolaunch-rs",
-        "name": "ZeroLaunch-rs"
-      },
-      {
-        "sourceId": "8ca112d8c6b3",
-        "projectSlug": "vintage-paper-texture-generator",
-        "name": "Vintage Paper Texture Generator"
-      },
-      {
-        "sourceId": "9af36c2e9f53",
-        "projectSlug": "banana-editor",
-        "name": "Banana Editor"
-      },
-      {
-        "sourceId": "a74bd90f773f",
-        "projectSlug": "binglish-ai",
-        "name": "Binglish- AI桌面英语"
-      },
-      {
-        "sourceId": "29418139b264",
-        "projectSlug": "banana-pro-com",
-        "name": "banana-pro.com"
-      },
-      {
-        "sourceId": "40fa1a1e9594",
-        "projectSlug": "project-d2c71b",
-        "name": "免费在线硬件测试平台"
-      },
-      {
-        "sourceId": "f78c3c9ef45a",
-        "projectSlug": "project-4bb27b",
-        "name": "今天记了么"
-      },
-      {
-        "sourceId": "d630ab728d7e",
-        "projectSlug": "online-timer",
-        "name": "online-timer"
-      },
-      {
-        "sourceId": "06a04c6635ba",
-        "projectSlug": "project-c83902",
-        "name": "可愛い絵文字と顔文字"
-      },
-      {
-        "sourceId": "05fd61f83c28",
-        "projectSlug": "nano-banana-pro-05fd61",
-        "name": "Nano Banana Pro"
-      },
-      {
-        "sourceId": "ae5f088fa41d",
-        "projectSlug": "project-6b8356",
-        "name": "公共网络记事本"
-      },
-      {
-        "sourceId": "c3d427ad3815",
-        "projectSlug": "word-to-time-calculator",
-        "name": "Word to Time Calculator"
-      },
-      {
-        "sourceId": "49ba1bea39aa",
-        "projectSlug": "project-b7a795",
-        "name": "屿乐春城邮"
-      },
-      {
-        "sourceId": "042d344610b6",
-        "projectSlug": "compare-two-word",
-        "name": "Compare Two Word"
-      },
-      {
-        "sourceId": "0b15a760a0f9",
-        "projectSlug": "project-61d747",
-        "name": "批量域名检查"
-      },
-      {
-        "sourceId": "fdcaf32b682a",
-        "projectSlug": "gif-to-frames",
-        "name": "Gif To Frames"
-      },
-      {
-        "sourceId": "dabbcab5f03c",
-        "projectSlug": "trygempix2-pro",
-        "name": "trygempix2.pro"
-      },
-      {
-        "sourceId": "f7e1f23e2ac5",
-        "projectSlug": "veo-ai-cloud",
-        "name": "veo-ai.cloud"
-      },
-      {
-        "sourceId": "d56b76f0f5f1",
-        "projectSlug": "iaiapp-org",
-        "name": "iaiapp.org"
-      },
-      {
-        "sourceId": "5175759c44ff",
-        "projectSlug": "nanobanana2ai-art",
-        "name": "nanobanana2ai.art"
-      },
-      {
-        "sourceId": "90c3f531561b",
-        "projectSlug": "project-73c1db",
-        "name": "小故事铺"
-      },
-      {
-        "sourceId": "11a96f09e828",
-        "projectSlug": "makemanga",
-        "name": "MakeManga"
-      },
-      {
-        "sourceId": "206113f0d695",
-        "projectSlug": "project-44f89a",
-        "name": "在线图片处理工具"
-      },
-      {
-        "sourceId": "0827b4f5bb1e",
-        "projectSlug": "fanfic-generator",
-        "name": "fanfic generator"
-      },
-      {
-        "sourceId": "4ac550fdea32",
-        "projectSlug": "sora2",
-        "name": "sora2"
-      },
-      {
-        "sourceId": "812432e89940",
-        "projectSlug": "project-6ca4bd",
-        "name": "简小派"
-      },
-      {
-        "sourceId": "4d88461226f0",
-        "projectSlug": "ytb-download",
-        "name": "YTB Download"
-      },
-      {
-        "sourceId": "4105020bee24",
-        "projectSlug": "sara2-io",
-        "name": "sara2.io"
-      },
-      {
-        "sourceId": "c425a12e015e",
-        "projectSlug": "shotai",
-        "name": "ShotAI"
-      },
-      {
-        "sourceId": "e7a4eb433f79",
-        "projectSlug": "ai-e7a4eb",
-        "name": "AI 图片转视频站"
-      },
-      {
-        "sourceId": "4f9e6a35ab26",
-        "projectSlug": "nano-banana-ai-4f9e6a",
-        "name": "Nano Banana AI"
-      },
-      {
-        "sourceId": "fd5d499315cc",
-        "projectSlug": "reze-engine",
-        "name": "Reze-Engine"
-      },
-      {
-        "sourceId": "d6697d085b98",
-        "projectSlug": "ai-d6697d",
-        "name": "AI 图像站"
-      },
-      {
-        "sourceId": "97e0a77fed64",
-        "projectSlug": "nano-banana-2-97e0a7",
-        "name": "Nano Banana 2"
-      },
-      {
-        "sourceId": "361fc9b6d3ef",
-        "projectSlug": "musci-361fc9",
-        "name": "musci"
-      },
-      {
-        "sourceId": "179cd9470d2c",
-        "projectSlug": "sora-2",
-        "name": "Sora 2"
-      },
-      {
-        "sourceId": "697f8b02228f",
-        "projectSlug": "nanobana-net",
-        "name": "nanobana.net"
-      },
-      {
-        "sourceId": "11372e9125d0",
-        "projectSlug": "ai-world-generator",
-        "name": "ai world generator"
-      },
-      {
-        "sourceId": "b4719cf3f088",
-        "projectSlug": "novavideo-ai",
-        "name": "novavideo.ai"
-      },
-      {
-        "sourceId": "4bbfa8aae653",
-        "projectSlug": "gempix-2",
-        "name": "gempix-2"
-      },
-      {
-        "sourceId": "bd33ddddb053",
-        "projectSlug": "photo-to-prompt",
-        "name": "photo to prompt"
-      },
-      {
-        "sourceId": "17869cb272ee",
-        "projectSlug": "tao-tracker",
-        "name": "TAO tracker"
-      },
-      {
-        "sourceId": "cfb6b6183dea",
-        "projectSlug": "telegram-ai",
-        "name": "Telegram AI助手"
-      },
-      {
-        "sourceId": "2d5792e5cefd",
-        "projectSlug": "syncvoice",
-        "name": "Syncvoice"
-      },
-      {
-        "sourceId": "3cb6616140c9",
-        "projectSlug": "ai-image-combine",
-        "name": "ai image combine"
-      },
-      {
-        "sourceId": "d1ff1419afd7",
-        "projectSlug": "create-custom-graffiti-art-online",
-        "name": "Create Custom Graffiti Art Online"
-      },
-      {
-        "sourceId": "34004dd1dc55",
-        "projectSlug": "rednote-video-download",
-        "name": "Rednote Video Download"
-      },
-      {
-        "sourceId": "ac3a10a9e300",
-        "projectSlug": "streamwindow-ac3a10",
-        "name": "StreamWindow"
-      },
-      {
-        "sourceId": "c53182459bfc",
-        "projectSlug": "project-36f025",
-        "name": "厕所淘金"
-      },
-      {
-        "sourceId": "c3ce99dd080a",
-        "projectSlug": "kidsbedroomideas",
-        "name": "KidsBedroomIdeas"
-      },
-      {
-        "sourceId": "4e5a14a08172",
-        "projectSlug": "seedream-image-generator",
-        "name": "Seedream Image Generator"
-      },
-      {
-        "sourceId": "0afc765e5fff",
-        "projectSlug": "swiftymenu",
-        "name": "SwiftyMenu"
-      },
-      {
-        "sourceId": "332f8c1ed6e7",
-        "projectSlug": "sharptooth",
-        "name": "Sharptooth"
-      },
-      {
-        "sourceId": "f9afae452f50",
-        "projectSlug": "cmd-x",
-        "name": "cmd+x"
-      },
-      {
-        "sourceId": "f1b504196ed4",
-        "projectSlug": "liveextractor",
-        "name": "LiveExtractor"
-      },
-      {
-        "sourceId": "8ee4d8c6b203",
-        "projectSlug": "regex",
-        "name": "RegEx+"
-      },
-      {
-        "sourceId": "a8a88b00672c",
-        "projectSlug": "magic-animal-generator",
-        "name": "Magic Animal Generator"
-      },
-      {
-        "sourceId": "d54188839f17",
-        "projectSlug": "readtube",
-        "name": "ReadTube"
-      },
-      {
-        "sourceId": "5e6c01d0358b",
-        "projectSlug": "xiustore",
-        "name": "XiuStore"
-      },
-      {
-        "sourceId": "c31b37172ddb",
-        "projectSlug": "openmontage-drama-studio",
-        "name": "OpenMontage Drama Studio"
-      },
-      {
-        "sourceId": "b5ceb65c91f0",
-        "projectSlug": "easegen",
-        "name": "EaseGen"
-      },
-      {
-        "sourceId": "7589f21bc1c1",
-        "projectSlug": "htmlshare",
-        "name": "HTMLShare"
-      },
-      {
-        "sourceId": "8681ac6d05ce",
-        "projectSlug": "project-70d754",
-        "name": "夸夸跨境"
-      },
-      {
-        "sourceId": "1fd0e64fd168",
-        "projectSlug": "cocodot-llm",
-        "name": "cocodot LLM 降智检测"
-      },
-      {
-        "sourceId": "4da7e4b92ebf",
-        "projectSlug": "ai-4da7e4",
-        "name": "AI快站模型质量检测"
-      },
-      {
-        "sourceId": "9445ef88677e",
-        "projectSlug": "project-90ede3",
-        "name": "大字白板"
-      },
-      {
-        "sourceId": "722c18b60a6e",
-        "projectSlug": "ai-722c18",
-        "name": "AI 小说作家"
-      },
-      {
-        "sourceId": "ba151e96be84",
-        "projectSlug": "invoice-downloader",
-        "name": "Invoice Downloader"
-      },
-      {
-        "sourceId": "3f497ded6afa",
-        "projectSlug": "beav",
-        "name": "Beav"
-      },
-      {
-        "sourceId": "d416892676aa",
-        "projectSlug": "gptgeminigrok-ai",
-        "name": "GPTGeminiGrok.AI"
-      },
-      {
-        "sourceId": "07b02d40c688",
-        "projectSlug": "seedance-2-0",
-        "name": "Seedance 2.0"
-      },
-      {
         "sourceId": "585425b80e0a",
         "projectSlug": "filinginsight",
         "name": "FilingInsight"
+      },
+      {
+        "sourceId": "26f4f0bf3a2a",
+        "projectSlug": "ai-voice-cloning",
+        "name": "AI Voice Cloning"
       },
       {
         "sourceId": "5bb04021fb5f",
@@ -1554,9 +2089,19 @@
         "name": "image-to-sketch"
       },
       {
+        "sourceId": "ba25769b234b",
+        "projectSlug": "humanizadordeia-app",
+        "name": "Humanizadordeia.app"
+      },
+      {
         "sourceId": "f7345311e74e",
         "projectSlug": "project-e22642",
         "name": "媒发"
+      },
+      {
+        "sourceId": "6df69c18c598",
+        "projectSlug": "demo2apk",
+        "name": "Demo2APK"
       },
       {
         "sourceId": "57c9db6de37e",
@@ -1564,9 +2109,19 @@
         "name": "音频转文字工具"
       },
       {
+        "sourceId": "361fc9b6d3ef",
+        "projectSlug": "musci-361fc9",
+        "name": "musci"
+      },
+      {
         "sourceId": "a163cbe83ca3",
         "projectSlug": "leawo-free-screen-recorder",
         "name": "Leawo free-screen-recorder"
+      },
+      {
+        "sourceId": "a571d9c5364c",
+        "projectSlug": "videobackgroundremover",
+        "name": "videobackgroundremover"
       },
       {
         "sourceId": "56d6a7a05565",
@@ -1574,9 +2129,19 @@
         "name": "AimtrainerX"
       },
       {
+        "sourceId": "48d3ff8181b2",
+        "projectSlug": "address-generator",
+        "name": "Address Generator"
+      },
+      {
         "sourceId": "67ccceb02d0f",
         "projectSlug": "melhorar-imagem",
         "name": "melhorar imagem"
+      },
+      {
+        "sourceId": "6ebc1779494a",
+        "projectSlug": "project-2d7bc4",
+        "name": "云文档查找工具"
       },
       {
         "sourceId": "d7d901fc3c66",
@@ -1584,9 +2149,19 @@
         "name": "Full Page Screenshot"
       },
       {
+        "sourceId": "b6bed7a216db",
+        "projectSlug": "ai-b6bed7",
+        "name": "小红书笔记AI生成"
+      },
+      {
         "sourceId": "677bed5830e5",
         "projectSlug": "resizeimage-dev",
         "name": "ResizeImage.dev"
+      },
+      {
+        "sourceId": "2d5dfb765c76",
+        "projectSlug": "launchsaas-org",
+        "name": "launchsaas.org"
       },
       {
         "sourceId": "c007f32ce610",
@@ -1594,9 +2169,19 @@
         "name": "ImageConverter.dev"
       },
       {
+        "sourceId": "a5d731b63dae",
+        "projectSlug": "ai-excel-translator",
+        "name": "AI Excel Translator"
+      },
+      {
         "sourceId": "506bb67d5dc2",
         "projectSlug": "openfolder",
         "name": "OpenFolder"
+      },
+      {
+        "sourceId": "5f478caff874",
+        "projectSlug": "songguru-ai",
+        "name": "SongGuru.AI"
       },
       {
         "sourceId": "2220f0de0e1a",
@@ -1604,9 +2189,19 @@
         "name": "AI 图像编辑器"
       },
       {
+        "sourceId": "b58969f61ff4",
+        "projectSlug": "promptgather",
+        "name": "PromptGather"
+      },
+      {
         "sourceId": "d65d5f08bcc6",
         "projectSlug": "ai-photo-prompt",
         "name": "AI Photo Prompt"
+      },
+      {
+        "sourceId": "e48113f0dcce",
+        "projectSlug": "checkaibots",
+        "name": "CheckAIBots"
       },
       {
         "sourceId": "8e85e92347c4",
@@ -1614,9 +2209,19 @@
         "name": "CSS2TW"
       },
       {
+        "sourceId": "ca8f5e4668fe",
+        "projectSlug": "csvtoany",
+        "name": "CSVtoAny"
+      },
+      {
         "sourceId": "a3c5e3b30fd9",
         "projectSlug": "sora2-video-studio",
         "name": "Sora2 Video Studio"
+      },
+      {
+        "sourceId": "170bf373ba6e",
+        "projectSlug": "project-3aff6b",
+        "name": "随身小记"
       },
       {
         "sourceId": "1d09e497a223",
@@ -1624,9 +2229,19 @@
         "name": "AI 播客生成器"
       },
       {
+        "sourceId": "1b1867c56181",
+        "projectSlug": "story-generator",
+        "name": "Story Generator"
+      },
+      {
         "sourceId": "52ed39d1a3af",
         "projectSlug": "prompthub",
         "name": "PromptHub提示词管理优化使用工具"
+      },
+      {
+        "sourceId": "75d4fa4af713",
+        "projectSlug": "paperprint",
+        "name": "PaperPrint"
       },
       {
         "sourceId": "c994b2d5f5a5",
@@ -1634,9 +2249,19 @@
         "name": "GenColoring AI"
       },
       {
+        "sourceId": "d1626eac1979",
+        "projectSlug": "e-ink",
+        "name": "E-ink"
+      },
+      {
         "sourceId": "eb9ad96d4c81",
         "projectSlug": "morse-coder",
         "name": "Morse Coder"
+      },
+      {
+        "sourceId": "d531b8a74428",
+        "projectSlug": "showmebestai",
+        "name": "ShowMeBestAI"
       },
       {
         "sourceId": "f8f8451d5e7e",
@@ -1644,9 +2269,19 @@
         "name": "Free Sora Watermark Adder"
       },
       {
+        "sourceId": "a4816714eab0",
+        "projectSlug": "deepsong-ai",
+        "name": "DeepSong AI"
+      },
+      {
         "sourceId": "1340397830c5",
         "projectSlug": "project-127627",
         "name": "在线记事本 – 免费在线文本编辑器与笔记分享"
+      },
+      {
+        "sourceId": "a7a13ccf466a",
+        "projectSlug": "appicongenerator",
+        "name": "AppIconGenerator"
       },
       {
         "sourceId": "30d844ee6ba8",
@@ -1654,9 +2289,19 @@
         "name": "Elisi"
       },
       {
+        "sourceId": "a810c2b63fbd",
+        "projectSlug": "sora2-api",
+        "name": "sora2 api"
+      },
+      {
         "sourceId": "20c0ba03b66b",
         "projectSlug": "ai-detector",
         "name": "AI Detector"
+      },
+      {
+        "sourceId": "fbec2bc164f7",
+        "projectSlug": "veriia-detector-de-ia",
+        "name": "VeriIA | Detector de ia"
       },
       {
         "sourceId": "ea075e49583e",
@@ -1664,9 +2309,19 @@
         "name": "Image to Image"
       },
       {
+        "sourceId": "954299db87fc",
+        "projectSlug": "modern-mermaid",
+        "name": "Modern Mermaid"
+      },
+      {
         "sourceId": "33bef829fae7",
         "projectSlug": "image-describer",
         "name": "Image Describer"
+      },
+      {
+        "sourceId": "16586e4797f8",
+        "projectSlug": "trendhub",
+        "name": "Trendhub"
       },
       {
         "sourceId": "76c19bb24e76",
@@ -1674,9 +2329,19 @@
         "name": "Liquid Glass HQ"
       },
       {
+        "sourceId": "4286bc0db829",
+        "projectSlug": "voyagard",
+        "name": "Voyagard"
+      },
+      {
         "sourceId": "15e2d9dd1789",
         "projectSlug": "synctunnel",
         "name": "SyncTunnel"
+      },
+      {
+        "sourceId": "6a2b5e2265c0",
+        "projectSlug": "project-099326",
+        "name": "优秀同传"
       },
       {
         "sourceId": "524a6cbf76d0",
@@ -1684,9 +2349,19 @@
         "name": "Turbo Learn"
       },
       {
+        "sourceId": "6ebe202530cd",
+        "projectSlug": "ltx2",
+        "name": "ltx2"
+      },
+      {
         "sourceId": "5f8a1142e76c",
         "projectSlug": "nano-banana-5f8a11",
         "name": "nano banana"
+      },
+      {
+        "sourceId": "99584768ea02",
+        "projectSlug": "zerolaunch-rs",
+        "name": "ZeroLaunch-rs"
       },
       {
         "sourceId": "5f4fb20c270d",
@@ -1694,14 +2369,29 @@
         "name": "List Difference"
       },
       {
+        "sourceId": "8ca112d8c6b3",
+        "projectSlug": "vintage-paper-texture-generator",
+        "name": "Vintage Paper Texture Generator"
+      },
+      {
         "sourceId": "dbd6554f5480",
         "projectSlug": "ai-review-generator",
         "name": "ai review generator"
       },
       {
+        "sourceId": "9af36c2e9f53",
+        "projectSlug": "banana-editor",
+        "name": "Banana Editor"
+      },
+      {
         "sourceId": "1555acc57fb6",
         "projectSlug": "sora-watermark-adder",
         "name": "Sora Watermark Adder"
+      },
+      {
+        "sourceId": "a74bd90f773f",
+        "projectSlug": "binglish-ai",
+        "name": "Binglish- AI桌面英语"
       },
       {
         "sourceId": "ebaec6163128",
@@ -1714,9 +2404,19 @@
         "name": "SongGet"
       },
       {
+        "sourceId": "29418139b264",
+        "projectSlug": "banana-pro-com",
+        "name": "banana-pro.com"
+      },
+      {
         "sourceId": "f99a3b69aabe",
         "projectSlug": "moyea-downloader",
         "name": "Moyea Downloader"
+      },
+      {
+        "sourceId": "40fa1a1e9594",
+        "projectSlug": "project-d2c71b",
+        "name": "免费在线硬件测试平台"
       },
       {
         "sourceId": "2a41851426b6",
@@ -1724,9 +2424,19 @@
         "name": "SAM TTS"
       },
       {
+        "sourceId": "f78c3c9ef45a",
+        "projectSlug": "project-4bb27b",
+        "name": "今天记了么"
+      },
+      {
         "sourceId": "0e4fd5d77cfd",
         "projectSlug": "ai-hairstlye-changer",
         "name": "AI Hairstlye Changer"
+      },
+      {
+        "sourceId": "d630ab728d7e",
+        "projectSlug": "online-timer",
+        "name": "online-timer"
       },
       {
         "sourceId": "a4b067618e87",
@@ -1734,9 +2444,19 @@
         "name": "顔文字屋"
       },
       {
+        "sourceId": "06a04c6635ba",
+        "projectSlug": "project-c83902",
+        "name": "可愛い絵文字と顔文字"
+      },
+      {
         "sourceId": "01d6b7b7c1ce",
         "projectSlug": "image-inverter",
         "name": "Image Inverter"
+      },
+      {
+        "sourceId": "05fd61f83c28",
+        "projectSlug": "nano-banana-pro-05fd61",
+        "name": "Nano Banana Pro"
       },
       {
         "sourceId": "cabd249211f0",
@@ -1744,9 +2464,19 @@
         "name": "Circle Crop Image"
       },
       {
+        "sourceId": "ae5f088fa41d",
+        "projectSlug": "project-6b8356",
+        "name": "公共网络记事本"
+      },
+      {
         "sourceId": "8d079b1dd6db",
         "projectSlug": "grayscale-image",
         "name": "Grayscale Image"
+      },
+      {
+        "sourceId": "c3d427ad3815",
+        "projectSlug": "word-to-time-calculator",
+        "name": "Word to Time Calculator"
       },
       {
         "sourceId": "0abb8f34210e",
@@ -1754,9 +2484,19 @@
         "name": "Veo 3.1 AI"
       },
       {
+        "sourceId": "49ba1bea39aa",
+        "projectSlug": "project-b7a795",
+        "name": "屿乐春城邮"
+      },
+      {
         "sourceId": "a8325470cfee",
         "projectSlug": "sora2-ai",
         "name": "Sora2 AI"
+      },
+      {
+        "sourceId": "042d344610b6",
+        "projectSlug": "compare-two-word",
+        "name": "Compare Two Word"
       },
       {
         "sourceId": "8d749e318add",
@@ -1764,9 +2504,19 @@
         "name": "灵象工具箱"
       },
       {
+        "sourceId": "0b15a760a0f9",
+        "projectSlug": "project-61d747",
+        "name": "批量域名检查"
+      },
+      {
         "sourceId": "b6b97cce3fc6",
         "projectSlug": "bulk-resize-images-online",
         "name": "Bulk Resize Images Online"
+      },
+      {
+        "sourceId": "fdcaf32b682a",
+        "projectSlug": "gif-to-frames",
+        "name": "Gif To Frames"
       },
       {
         "sourceId": "d28928c4d6ff",
@@ -1774,14 +2524,29 @@
         "name": "Sora Video Downloader"
       },
       {
+        "sourceId": "dabbcab5f03c",
+        "projectSlug": "trygempix2-pro",
+        "name": "trygempix2.pro"
+      },
+      {
         "sourceId": "0ab392aab76f",
         "projectSlug": "gemini-storybook-gallery",
         "name": "Gemini Storybook Gallery"
       },
       {
+        "sourceId": "f7e1f23e2ac5",
+        "projectSlug": "veo-ai-cloud",
+        "name": "veo-ai.cloud"
+      },
+      {
         "sourceId": "3f6ec19edaf8",
         "projectSlug": "to-md",
         "name": "TO MD"
+      },
+      {
+        "sourceId": "d56b76f0f5f1",
+        "projectSlug": "iaiapp-org",
+        "name": "iaiapp.org"
       },
       {
         "sourceId": "5e61049c88ce",
@@ -1794,6 +2559,11 @@
         "name": "对话翻译器"
       },
       {
+        "sourceId": "5175759c44ff",
+        "projectSlug": "nanobanana2ai-art",
+        "name": "nanobanana2ai.art"
+      },
+      {
         "sourceId": "db5045670e03",
         "projectSlug": "project-8ae65c",
         "name": "软著宝"
@@ -1802,6 +2572,11 @@
         "sourceId": "d7b20e46247f",
         "projectSlug": "nano-banana-ai-d7b20e",
         "name": "Nano Banana AI"
+      },
+      {
+        "sourceId": "90c3f531561b",
+        "projectSlug": "project-73c1db",
+        "name": "小故事铺"
       },
       {
         "sourceId": "0caca6e4c15e",
@@ -1814,6 +2589,11 @@
         "name": "LaunchitX"
       },
       {
+        "sourceId": "11a96f09e828",
+        "projectSlug": "makemanga",
+        "name": "MakeManga"
+      },
+      {
         "sourceId": "31740ddc6f16",
         "projectSlug": "nanavis",
         "name": "NanaVis"
@@ -1822,6 +2602,11 @@
         "sourceId": "887ad999483a",
         "projectSlug": "dr-checker-887ad9",
         "name": "DR checker"
+      },
+      {
+        "sourceId": "206113f0d695",
+        "projectSlug": "project-44f89a",
+        "name": "在线图片处理工具"
       },
       {
         "sourceId": "504b4eea4e69",
@@ -1834,6 +2619,11 @@
         "name": "Nano Banana"
       },
       {
+        "sourceId": "0827b4f5bb1e",
+        "projectSlug": "fanfic-generator",
+        "name": "fanfic generator"
+      },
+      {
         "sourceId": "930f776367cc",
         "projectSlug": "teleprompter",
         "name": "Teleprompter"
@@ -1842,6 +2632,11 @@
         "sourceId": "81cc4ab3b50c",
         "projectSlug": "itpm",
         "name": "信息系统项目管理师重点总结itpm"
+      },
+      {
+        "sourceId": "4ac550fdea32",
+        "projectSlug": "sora2",
+        "name": "sora2"
       },
       {
         "sourceId": "d495fa92fe4c",
@@ -1854,6 +2649,11 @@
         "name": "Nano Banana AI 图像编辑器"
       },
       {
+        "sourceId": "812432e89940",
+        "projectSlug": "project-6ca4bd",
+        "name": "简小派"
+      },
+      {
         "sourceId": "45c0ea247fd0",
         "projectSlug": "nanoimg",
         "name": "NanoImg"
@@ -1862,6 +2662,11 @@
         "sourceId": "b0c45405cfbc",
         "projectSlug": "privydrop",
         "name": "PrivyDrop"
+      },
+      {
+        "sourceId": "4d88461226f0",
+        "projectSlug": "ytb-download",
+        "name": "YTB Download"
       },
       {
         "sourceId": "a469cefc59c6",
@@ -1874,6 +2679,11 @@
         "name": "Flower Drawing 花卉绘画"
       },
       {
+        "sourceId": "4105020bee24",
+        "projectSlug": "sara2-io",
+        "name": "sara2.io"
+      },
+      {
         "sourceId": "a6a3ea520f06",
         "projectSlug": "ios-a6a3ea",
         "name": "萌宠计划（iOS）"
@@ -1882,6 +2692,11 @@
         "sourceId": "b43b99fa7d4a",
         "projectSlug": "fish-drawing",
         "name": "Fish Drawing 鱼类绘画"
+      },
+      {
+        "sourceId": "c425a12e015e",
+        "projectSlug": "shotai",
+        "name": "ShotAI"
       },
       {
         "sourceId": "3f83cd2604b1",
@@ -1899,6 +2714,11 @@
         "name": "AI 取名网"
       },
       {
+        "sourceId": "e7a4eb433f79",
+        "projectSlug": "ai-e7a4eb",
+        "name": "AI 图片转视频站"
+      },
+      {
         "sourceId": "ff5bd0598d53",
         "projectSlug": "project-59bd5b",
         "name": "实用小工具：时间格式转换和计算器"
@@ -1912,6 +2732,11 @@
         "sourceId": "8c5c9d7e1fc2",
         "projectSlug": "flux-1-kontext-image-generator",
         "name": "FLUX.1 Kontext Image Generator"
+      },
+      {
+        "sourceId": "4f9e6a35ab26",
+        "projectSlug": "nano-banana-ai-4f9e6a",
+        "name": "Nano Banana AI"
       },
       {
         "sourceId": "10ccadf7b997",
@@ -1929,6 +2754,11 @@
         "name": "AI Baby Generator"
       },
       {
+        "sourceId": "fd5d499315cc",
+        "projectSlug": "reze-engine",
+        "name": "Reze-Engine"
+      },
+      {
         "sourceId": "c971ae3b16b0",
         "projectSlug": "pmos",
         "name": "PMoS"
@@ -1942,6 +2772,11 @@
         "sourceId": "01176f38a4da",
         "projectSlug": "project-ee1e4d",
         "name": "台灣解夢"
+      },
+      {
+        "sourceId": "d6697d085b98",
+        "projectSlug": "ai-d6697d",
+        "name": "AI 图像站"
       },
       {
         "sourceId": "922d0645efcf",
@@ -1959,6 +2794,11 @@
         "name": "AI 随机图片生成器"
       },
       {
+        "sourceId": "97e0a77fed64",
+        "projectSlug": "nano-banana-2-97e0a7",
+        "name": "Nano Banana 2"
+      },
+      {
         "sourceId": "f7f7d5048ce7",
         "projectSlug": "scream-ai",
         "name": "scream ai"
@@ -1972,6 +2812,11 @@
         "sourceId": "e6fc70331928",
         "projectSlug": "bypass-turnitin",
         "name": "Bypass Turnitin"
+      },
+      {
+        "sourceId": "361fc9b6d3ef",
+        "projectSlug": "musci-361fc9",
+        "name": "musci"
       },
       {
         "sourceId": "aef4544a5826",
@@ -1989,6 +2834,11 @@
         "name": "product-rule"
       },
       {
+        "sourceId": "179cd9470d2c",
+        "projectSlug": "sora-2",
+        "name": "Sora 2"
+      },
+      {
         "sourceId": "5243b0e1e33a",
         "projectSlug": "banana-nana-ai",
         "name": "banana nana ai"
@@ -2002,6 +2852,11 @@
         "sourceId": "1af2d36f8194",
         "projectSlug": "ai-line-art-generator",
         "name": "AI Line Art Generator"
+      },
+      {
+        "sourceId": "697f8b02228f",
+        "projectSlug": "nanobana-net",
+        "name": "nanobana.net"
       },
       {
         "sourceId": "fd352f3471e7",
@@ -2019,6 +2874,11 @@
         "name": "Proof of Awesome"
       },
       {
+        "sourceId": "11372e9125d0",
+        "projectSlug": "ai-world-generator",
+        "name": "ai world generator"
+      },
+      {
         "sourceId": "ec92cd58eed6",
         "projectSlug": "pdflance",
         "name": "PDFLance"
@@ -2027,6 +2887,11 @@
         "sourceId": "2e3a90cc5dbe",
         "projectSlug": "free-qwen-image-edit-ai",
         "name": "Free Qwen Image Edit AI"
+      },
+      {
+        "sourceId": "b4719cf3f088",
+        "projectSlug": "novavideo-ai",
+        "name": "novavideo.ai"
       },
       {
         "sourceId": "0bef1d1994ff",
@@ -2044,6 +2909,11 @@
         "name": "Veo3 video"
       },
       {
+        "sourceId": "4bbfa8aae653",
+        "projectSlug": "gempix-2",
+        "name": "gempix-2"
+      },
+      {
         "sourceId": "a2f79c7549be",
         "projectSlug": "opus-to-mp3",
         "name": "opus to mp3"
@@ -2057,6 +2927,11 @@
         "sourceId": "277de6e2ac3a",
         "projectSlug": "loraai",
         "name": "LoraAI"
+      },
+      {
+        "sourceId": "bd33ddddb053",
+        "projectSlug": "photo-to-prompt",
+        "name": "photo to prompt"
       },
       {
         "sourceId": "00bb9b8335cd",
@@ -2074,6 +2949,11 @@
         "name": "Ask Me Anything"
       },
       {
+        "sourceId": "17869cb272ee",
+        "projectSlug": "tao-tracker",
+        "name": "TAO tracker"
+      },
+      {
         "sourceId": "21640948944a",
         "projectSlug": "free-ai-for-everyone",
         "name": "Free AI for Everyone"
@@ -2087,6 +2967,11 @@
         "sourceId": "9199e3d2a8b9",
         "projectSlug": "notegen",
         "name": "NoteGen"
+      },
+      {
+        "sourceId": "cfb6b6183dea",
+        "projectSlug": "telegram-ai",
+        "name": "Telegram AI助手"
       },
       {
         "sourceId": "32a118a2351d",
@@ -2104,6 +2989,11 @@
         "name": "Mii Maker"
       },
       {
+        "sourceId": "2d5792e5cefd",
+        "projectSlug": "syncvoice",
+        "name": "Syncvoice"
+      },
+      {
         "sourceId": "1454a8eca5ca",
         "projectSlug": "image-to-image-ai",
         "name": "Image to Image AI"
@@ -2117,6 +3007,11 @@
         "sourceId": "7c368d313122",
         "projectSlug": "json-merge",
         "name": "JSON Merge"
+      },
+      {
+        "sourceId": "3cb6616140c9",
+        "projectSlug": "ai-image-combine",
+        "name": "ai image combine"
       },
       {
         "sourceId": "51641fee23dd",
@@ -2134,6 +3029,11 @@
         "name": "AIHuntList"
       },
       {
+        "sourceId": "d1ff1419afd7",
+        "projectSlug": "create-custom-graffiti-art-online",
+        "name": "Create Custom Graffiti Art Online"
+      },
+      {
         "sourceId": "4c8d367d4be9",
         "projectSlug": "project-0b03b6",
         "name": "反应速度测试"
@@ -2147,6 +3047,11 @@
         "sourceId": "9cf5a8315cf2",
         "projectSlug": "nestsaas",
         "name": "NestSaaS"
+      },
+      {
+        "sourceId": "34004dd1dc55",
+        "projectSlug": "rednote-video-download",
+        "name": "Rednote Video Download"
       },
       {
         "sourceId": "5d05c06012db",
@@ -2164,6 +3069,11 @@
         "name": "SnapReader"
       },
       {
+        "sourceId": "ac3a10a9e300",
+        "projectSlug": "streamwindow-ac3a10",
+        "name": "StreamWindow"
+      },
+      {
         "sourceId": "1af4ad66738a",
         "projectSlug": "project-ae2d13",
         "name": "色盲检测"
@@ -2177,6 +3087,11 @@
         "sourceId": "66d198bf767a",
         "projectSlug": "transmonkey",
         "name": "Transmonkey"
+      },
+      {
+        "sourceId": "c53182459bfc",
+        "projectSlug": "project-36f025",
+        "name": "厕所淘金"
       },
       {
         "sourceId": "9691f2d3bf66",
@@ -2194,6 +3109,11 @@
         "name": "TeachAny"
       },
       {
+        "sourceId": "c3ce99dd080a",
+        "projectSlug": "kidsbedroomideas",
+        "name": "KidsBedroomIdeas"
+      },
+      {
         "sourceId": "57e027060b2f",
         "projectSlug": "white-pic",
         "name": "White Pic - 白色背景图片"
@@ -2207,6 +3127,11 @@
         "sourceId": "f5ee41c45c43",
         "projectSlug": "imgkits",
         "name": "Imgkits"
+      },
+      {
+        "sourceId": "4e5a14a08172",
+        "projectSlug": "seedream-image-generator",
+        "name": "Seedream Image Generator"
       },
       {
         "sourceId": "19aaa7c1b619",
@@ -2224,6 +3149,11 @@
         "name": "AgentHunter"
       },
       {
+        "sourceId": "0afc765e5fff",
+        "projectSlug": "swiftymenu",
+        "name": "SwiftyMenu"
+      },
+      {
         "sourceId": "c5b5ac73b480",
         "projectSlug": "project-14aeac",
         "name": "微信小程序-途搭"
@@ -2232,6 +3162,11 @@
         "sourceId": "0e970fc9cfc4",
         "projectSlug": "english-daily",
         "name": "English Daily"
+      },
+      {
+        "sourceId": "332f8c1ed6e7",
+        "projectSlug": "sharptooth",
+        "name": "Sharptooth"
       },
       {
         "sourceId": "2421e7616358",
@@ -2249,6 +3184,11 @@
         "name": "AI 今日热榜"
       },
       {
+        "sourceId": "f9afae452f50",
+        "projectSlug": "cmd-x",
+        "name": "cmd+x"
+      },
+      {
         "sourceId": "f0d1eccdbb2a",
         "projectSlug": "simplethumbnail",
         "name": "SimpleThumbnail"
@@ -2262,6 +3202,11 @@
         "sourceId": "9aac27983671",
         "projectSlug": "buzz-cut-ai",
         "name": "buzz-cut AI"
+      },
+      {
+        "sourceId": "f1b504196ed4",
+        "projectSlug": "liveextractor",
+        "name": "LiveExtractor"
       },
       {
         "sourceId": "c8a0d86f72cb",
@@ -2284,6 +3229,11 @@
         "name": "Veo 3 AI"
       },
       {
+        "sourceId": "8ee4d8c6b203",
+        "projectSlug": "regex",
+        "name": "RegEx+"
+      },
+      {
         "sourceId": "cebc555568cb",
         "projectSlug": "mental-age-test",
         "name": "Mental Age Test"
@@ -2304,6 +3254,11 @@
         "name": "Board Foot Calculator"
       },
       {
+        "sourceId": "a8a88b00672c",
+        "projectSlug": "magic-animal-generator",
+        "name": "Magic Animal Generator"
+      },
+      {
         "sourceId": "cadf905ea559",
         "projectSlug": "nanoeditor",
         "name": "NanoEditor"
@@ -2322,6 +3277,11 @@
         "sourceId": "adacf0ee92be",
         "projectSlug": "mksaas-com",
         "name": "mksaas.com"
+      },
+      {
+        "sourceId": "d54188839f17",
+        "projectSlug": "readtube",
+        "name": "ReadTube"
       },
       {
         "sourceId": "9ed52fd507f1",
@@ -6791,6 +7751,541 @@
     ],
     "changed": [
       {
+        "sourceId": "a311cb071ba1",
+        "projectSlug": "common-room",
+        "name": "Common Room 預約平台"
+      },
+      {
+        "sourceId": "f95d9e404a0b",
+        "projectSlug": "lifebadges",
+        "name": "LifeBadges"
+      },
+      {
+        "sourceId": "401991b3aa88",
+        "projectSlug": "find-remote-jobs",
+        "name": "Find Remote Jobs"
+      },
+      {
+        "sourceId": "6d663411e290",
+        "projectSlug": "pdf-fan",
+        "name": "PDF Fan"
+      },
+      {
+        "sourceId": "c5fbc1c0c4f9",
+        "projectSlug": "project-3ff224",
+        "name": "轻点工具箱"
+      },
+      {
+        "sourceId": "8bcfba4025b9",
+        "projectSlug": "project-1611d2",
+        "name": "命书"
+      },
+      {
+        "sourceId": "1924a621dec3",
+        "projectSlug": "project-9ce629",
+        "name": "公益影像档案馆"
+      },
+      {
+        "sourceId": "4bf79e869080",
+        "projectSlug": "dere-quiz",
+        "name": "Dere Quiz"
+      },
+      {
+        "sourceId": "521a6b1d907f",
+        "projectSlug": "project-3d099f",
+        "name": "内在星球"
+      },
+      {
+        "sourceId": "c401bbcf745f",
+        "projectSlug": "tokenytab",
+        "name": "TokenyTab"
+      },
+      {
+        "sourceId": "3cfd74c9af79",
+        "projectSlug": "vivida",
+        "name": "Vivida"
+      },
+      {
+        "sourceId": "f994f4859959",
+        "projectSlug": "leise",
+        "name": "Leise"
+      },
+      {
+        "sourceId": "b7645608bfb1",
+        "projectSlug": "project-ab149b",
+        "name": "全局软件计时器"
+      },
+      {
+        "sourceId": "157eb9ab2909",
+        "projectSlug": "qingxiu",
+        "name": "清休 Qingxiu"
+      },
+      {
+        "sourceId": "8e3ea682520e",
+        "projectSlug": "alink-rdp",
+        "name": "ALink RDP"
+      },
+      {
+        "sourceId": "e7bc0342840a",
+        "projectSlug": "alink-pro",
+        "name": "ALink Pro"
+      },
+      {
+        "sourceId": "c7d0d586cd73",
+        "projectSlug": "ipsee",
+        "name": "IPSEE"
+      },
+      {
+        "sourceId": "b72f5cc5abee",
+        "projectSlug": "project-a922a7",
+        "name": "选图汪本机搜图"
+      },
+      {
+        "sourceId": "89d1b3a4f8a3",
+        "projectSlug": "project-3fafdb",
+        "name": "租房合同避坑体检助手"
+      },
+      {
+        "sourceId": "9da727ded16c",
+        "projectSlug": "laborguard",
+        "name": "裁员赔偿精算 LaborGuard"
+      },
+      {
+        "sourceId": "852730a4af8a",
+        "projectSlug": "refundshield",
+        "name": "消费维权 RefundShield"
+      },
+      {
+        "sourceId": "564198d041ed",
+        "projectSlug": "trellis-2",
+        "name": "TRELLIS 2"
+      },
+      {
+        "sourceId": "97861320cf86",
+        "projectSlug": "project-19d5fd",
+        "name": "千流短剧生成预算"
+      },
+      {
+        "sourceId": "08237926b261",
+        "projectSlug": "project-d36006",
+        "name": "会员比比"
+      },
+      {
+        "sourceId": "901000fa80e9",
+        "projectSlug": "pdf-901000",
+        "name": "轻档PDF"
+      },
+      {
+        "sourceId": "071f62dfc913",
+        "projectSlug": "csv",
+        "name": "CSV 两表对账样例"
+      },
+      {
+        "sourceId": "f750374b6492",
+        "projectSlug": "project-a345bc",
+        "name": "出海汇"
+      },
+      {
+        "sourceId": "10a2b900626c",
+        "projectSlug": "loftbound",
+        "name": "Loftbound"
+      },
+      {
+        "sourceId": "a770d139eb06",
+        "projectSlug": "neopan",
+        "name": "NeoPan 网盘批量管理工具"
+      },
+      {
+        "sourceId": "9a0ab670a937",
+        "projectSlug": "vibe-dance-ai",
+        "name": "Vibe Dance AI"
+      },
+      {
+        "sourceId": "3235eb8db166",
+        "projectSlug": "yvd",
+        "name": "YVD"
+      },
+      {
+        "sourceId": "f85ca5769b26",
+        "projectSlug": "paper2pptx",
+        "name": "Paper2PPTX"
+      },
+      {
+        "sourceId": "a9bbbddede40",
+        "projectSlug": "snapstl",
+        "name": "SnapSTL"
+      },
+      {
+        "sourceId": "489d33b1b670",
+        "projectSlug": "fundingarb-radar",
+        "name": "FundingArb Radar"
+      },
+      {
+        "sourceId": "63d94c1177b5",
+        "projectSlug": "frameskiff",
+        "name": "帧舟 FrameSkiff"
+      },
+      {
+        "sourceId": "a8c79fd431a2",
+        "projectSlug": "movemyphoto",
+        "name": "MoveMyPhoto"
+      },
+      {
+        "sourceId": "df7a3c0aeb93",
+        "projectSlug": "ashora",
+        "name": "Ashora"
+      },
+      {
+        "sourceId": "f000e1e2e995",
+        "projectSlug": "mellow",
+        "name": "慢慢 Mellow"
+      },
+      {
+        "sourceId": "b280ff07933a",
+        "projectSlug": "anystitch",
+        "name": "AnyStitch 爱拼长图"
+      },
+      {
+        "sourceId": "ef50e5bf4a84",
+        "projectSlug": "voiceshard",
+        "name": "Voiceshard"
+      },
+      {
+        "sourceId": "4d2156203e81",
+        "projectSlug": "sonicert",
+        "name": "Sonicert"
+      },
+      {
+        "sourceId": "96fba200e81d",
+        "projectSlug": "the-tattoo-generator",
+        "name": "The Tattoo Generator"
+      },
+      {
+        "sourceId": "d8a87aad610e",
+        "projectSlug": "generate-ai-rap-video",
+        "name": "Generate AI Rap Video"
+      },
+      {
+        "sourceId": "c6a5e4c2c3e6",
+        "projectSlug": "handwriting-to-ocr",
+        "name": "Handwriting to OCR"
+      },
+      {
+        "sourceId": "8f8ca72a6faa",
+        "projectSlug": "filewise",
+        "name": "Filewise"
+      },
+      {
+        "sourceId": "adfd46e67b6c",
+        "projectSlug": "shotbox",
+        "name": "Shotbox"
+      },
+      {
+        "sourceId": "f90d8a9a82b6",
+        "projectSlug": "twinsubs",
+        "name": "双语幕 Twinsubs"
+      },
+      {
+        "sourceId": "0d68745c6cba",
+        "projectSlug": "zapthen",
+        "name": "Zapthen"
+      },
+      {
+        "sourceId": "a07ef0e28aa0",
+        "projectSlug": "project-7939e3",
+        "name": "声忆"
+      },
+      {
+        "sourceId": "d46575128678",
+        "projectSlug": "project-6f5088",
+        "name": "活更久"
+      },
+      {
+        "sourceId": "1e09eec92f7d",
+        "projectSlug": "ipocketremote",
+        "name": "口袋遥控器（iPocketRemote）"
+      },
+      {
+        "sourceId": "f51a785a7e27",
+        "projectSlug": "filetrail",
+        "name": "FileTrail"
+      },
+      {
+        "sourceId": "06e504a28e1b",
+        "projectSlug": "tinymast",
+        "name": "TinyMast"
+      },
+      {
+        "sourceId": "774a056d98f4",
+        "projectSlug": "project-91ce24",
+        "name": "百用工具箱"
+      },
+      {
+        "sourceId": "63d75847da8e",
+        "projectSlug": "photo-timestamp",
+        "name": "Photo Timestamp"
+      },
+      {
+        "sourceId": "f066073f8354",
+        "projectSlug": "magi-2-ai",
+        "name": "MAGI 2 AI"
+      },
+      {
+        "sourceId": "d80cf23a2f65",
+        "projectSlug": "emote-resizer",
+        "name": "Emote Resizer"
+      },
+      {
+        "sourceId": "c6513a9b4d5e",
+        "projectSlug": "free-image-merger",
+        "name": "Free Image Merger"
+      },
+      {
+        "sourceId": "e627ff799c98",
+        "projectSlug": "songifted",
+        "name": "Songifted"
+      },
+      {
+        "sourceId": "509f58cb1efc",
+        "projectSlug": "tryonswap",
+        "name": "TryOnSwap"
+      },
+      {
+        "sourceId": "fb937cf479be",
+        "projectSlug": "pawmotif",
+        "name": "PawMotif"
+      },
+      {
+        "sourceId": "5b880e03a54e",
+        "projectSlug": "makeitrap",
+        "name": "MakeItRap"
+      },
+      {
+        "sourceId": "15b11d2bc081",
+        "projectSlug": "flyprint",
+        "name": "航迹 Flyprint"
+      },
+      {
+        "sourceId": "1bd7719c1e01",
+        "projectSlug": "sol-next",
+        "name": "Sol Next"
+      },
+      {
+        "sourceId": "931d84e65190",
+        "projectSlug": "project-cf183c",
+        "name": "今日世界"
+      },
+      {
+        "sourceId": "ad09b80f4d80",
+        "projectSlug": "deerly-baby-tracker-log",
+        "name": "Deerly – Baby Tracker & Log"
+      },
+      {
+        "sourceId": "9ab414520e60",
+        "projectSlug": "pricedog",
+        "name": "PriceDog"
+      },
+      {
+        "sourceId": "d3f8fdaf384b",
+        "projectSlug": "stylefuse",
+        "name": "StyleFuse"
+      },
+      {
+        "sourceId": "b258cba92da1",
+        "projectSlug": "creoart-poster-studio",
+        "name": "CreoArt Poster Studio"
+      },
+      {
+        "sourceId": "e85b6c4bdbe9",
+        "projectSlug": "paintpane",
+        "name": "观画壁纸 Paintpane"
+      },
+      {
+        "sourceId": "14cbf74df3aa",
+        "projectSlug": "spriteskin",
+        "name": "SpriteSkin"
+      },
+      {
+        "sourceId": "397897e197f6",
+        "projectSlug": "ascii-camera",
+        "name": "ASCII Camera"
+      },
+      {
+        "sourceId": "6e617f62ab90",
+        "projectSlug": "xicoclean",
+        "name": "XicoClean"
+      },
+      {
+        "sourceId": "1a5938d29a70",
+        "projectSlug": "ohmyshot",
+        "name": "OhMyShot"
+      },
+      {
+        "sourceId": "7f594c1827e0",
+        "projectSlug": "parkmemo",
+        "name": "泊记 ParkMemo"
+      },
+      {
+        "sourceId": "8f79bb701e57",
+        "projectSlug": "mrr-bench",
+        "name": "MRR Bench"
+      },
+      {
+        "sourceId": "c729597247e3",
+        "projectSlug": "automd",
+        "name": "AutoMD"
+      },
+      {
+        "sourceId": "e5224c3501ff",
+        "projectSlug": "imagetoprompts",
+        "name": "ImageToPrompts"
+      },
+      {
+        "sourceId": "8f6b21ed44c9",
+        "projectSlug": "paychacha",
+        "name": "PayChacha"
+      },
+      {
+        "sourceId": "3b076120bd2d",
+        "projectSlug": "logoxd",
+        "name": "LogoXD"
+      },
+      {
+        "sourceId": "27a1a93032f1",
+        "projectSlug": "stagepeek",
+        "name": "StagePeek"
+      },
+      {
+        "sourceId": "288922b31c0a",
+        "projectSlug": "english-in-telugu-typing",
+        "name": "English in Telugu Typing"
+      },
+      {
+        "sourceId": "5c2280ca70e0",
+        "projectSlug": "v2note",
+        "name": "一篇 V2Note"
+      },
+      {
+        "sourceId": "fc9915929de4",
+        "projectSlug": "project-87ffc0",
+        "name": "圆明园数字复原计划"
+      },
+      {
+        "sourceId": "b79b9aa75349",
+        "projectSlug": "ai-img2img",
+        "name": "AI Img2Img"
+      },
+      {
+        "sourceId": "0b7e43946113",
+        "projectSlug": "project-d27bbb",
+        "name": "刺猬关系"
+      },
+      {
+        "sourceId": "f12ce48f8c8a",
+        "projectSlug": "project-401889",
+        "name": "小猫陪你"
+      },
+      {
+        "sourceId": "eb4e43ce1c7c",
+        "projectSlug": "justmarkdown",
+        "name": "JustMarkdown"
+      },
+      {
+        "sourceId": "de133fd93091",
+        "projectSlug": "web2md",
+        "name": "Web2MD"
+      },
+      {
+        "sourceId": "4c86f9493c4e",
+        "projectSlug": "inplain",
+        "name": "Inplain"
+      },
+      {
+        "sourceId": "a7b6302f7ad7",
+        "projectSlug": "hearl",
+        "name": "Hearl"
+      },
+      {
+        "sourceId": "8f743f9ac78e",
+        "projectSlug": "alphasift",
+        "name": "AlphaSift 公开选股与胜率看板"
+      },
+      {
+        "sourceId": "57bb6aad3fb6",
+        "projectSlug": "pik",
+        "name": "Pik"
+      },
+      {
+        "sourceId": "712e2a8e082e",
+        "projectSlug": "rake",
+        "name": "Rake"
+      },
+      {
+        "sourceId": "16117ebcfd6a",
+        "projectSlug": "removebackground-me",
+        "name": "removebackground.me"
+      },
+      {
+        "sourceId": "9ab5dbd741ef",
+        "projectSlug": "bulkimggenerator",
+        "name": "BulkImgGenerator"
+      },
+      {
+        "sourceId": "ceb93e46d499",
+        "projectSlug": "to-any-ai-ai",
+        "name": "To Any AI（万物生AI）"
+      },
+      {
+        "sourceId": "9b8504b59725",
+        "projectSlug": "tingmu",
+        "name": "听幕 Tingmu"
+      },
+      {
+        "sourceId": "ae587f207180",
+        "projectSlug": "morsecove",
+        "name": "Morsecove"
+      },
+      {
+        "sourceId": "7d7ea06a1272",
+        "projectSlug": "troop-benefits",
+        "name": "Troop Benefits"
+      },
+      {
+        "sourceId": "cccc35f29c49",
+        "projectSlug": "flowvoice",
+        "name": "FlowVoice 流声"
+      },
+      {
+        "sourceId": "9ca8ebe24ceb",
+        "projectSlug": "image2ai",
+        "name": "Image2AI"
+      },
+      {
+        "sourceId": "8b7bf7a93a16",
+        "projectSlug": "project-325aeb",
+        "name": "熊炼训练记录"
+      },
+      {
+        "sourceId": "141d5bbc939e",
+        "projectSlug": "project-a0deac",
+        "name": "微言表单"
+      },
+      {
+        "sourceId": "edbc31c731a5",
+        "projectSlug": "project-cf57c5",
+        "name": "转山共行"
+      },
+      {
+        "sourceId": "ec2ab643ebe1",
+        "projectSlug": "hskwin",
+        "name": "HSKWin"
+      },
+      {
+        "sourceId": "71c37ebfd050",
+        "projectSlug": "openfmv",
+        "name": "OpenFMV"
+      },
+      {
         "sourceId": "5be598e5db1a",
         "projectSlug": "project-1e174c",
         "name": "赛博小生灵"
@@ -7186,11 +8681,6 @@
         "name": "Bazi Diff"
       },
       {
-        "sourceId": "6b5c3b147ee7",
-        "projectSlug": "telo",
-        "name": "Telo"
-      },
-      {
         "sourceId": "c4f5d92d20ff",
         "projectSlug": "52",
         "name": "52出海"
@@ -7289,11 +8779,6 @@
         "sourceId": "93dc73569cf8",
         "projectSlug": "giffgaff",
         "name": "giffgaff 保号提醒工具"
-      },
-      {
-        "sourceId": "d2c14a7f356b",
-        "projectSlug": "lyncis",
-        "name": "灵犀 Lyncis"
       },
       {
         "sourceId": "6a9a33030104",
@@ -7856,11 +9341,6 @@
         "name": "KinetMinutes"
       },
       {
-        "sourceId": "b5e9140c51e0",
-        "projectSlug": "kinetmemory",
-        "name": "KinetMemory"
-      },
-      {
         "sourceId": "ea0bbb55b20d",
         "projectSlug": "kinetstudy",
         "name": "KinetStudy"
@@ -7869,11 +9349,6 @@
         "sourceId": "6df1ff22178e",
         "projectSlug": "kinetmorning",
         "name": "KinetMorning"
-      },
-      {
-        "sourceId": "5b98a636402e",
-        "projectSlug": "clasp-focus",
-        "name": "Clasp Focus"
       },
       {
         "sourceId": "d05d92c76f48",
@@ -7914,11 +9389,6 @@
         "sourceId": "3ef6db65731e",
         "projectSlug": "furchart",
         "name": "FurChart"
-      },
-      {
-        "sourceId": "7b9268905a70",
-        "projectSlug": "duofolio",
-        "name": "DuoFolio"
       },
       {
         "sourceId": "f8fd1d91efb7",
@@ -12361,6 +13831,11 @@
         "name": "cv.cm"
       },
       {
+        "sourceId": "ad0c3e68dd30",
+        "projectSlug": "cv-cm-ad0c3e",
+        "name": "cv.cm 免费测试"
+      },
+      {
         "sourceId": "2072cb39ffba",
         "projectSlug": "aigptimage",
         "name": "AIGPTImage"
@@ -13249,836 +14724,6 @@
         "sourceId": "f83ab3ee86e5",
         "projectSlug": "octopus",
         "name": "Octopus"
-      },
-      {
-        "sourceId": "0d2613fcc42e",
-        "projectSlug": "seedance2",
-        "name": "seedance2"
-      },
-      {
-        "sourceId": "fd69443b68f5",
-        "projectSlug": "sipsip-ai",
-        "name": "sipsip.ai"
-      },
-      {
-        "sourceId": "fac9d603477a",
-        "projectSlug": "banana-ppt",
-        "name": "banana-PPT"
-      },
-      {
-        "sourceId": "047a3608df00",
-        "projectSlug": "yizhan-club",
-        "name": "yizhan.club"
-      },
-      {
-        "sourceId": "020594be92d8",
-        "projectSlug": "streamwindow",
-        "name": "StreamWindow"
-      },
-      {
-        "sourceId": "a59d04a6b3c3",
-        "projectSlug": "ticktot",
-        "name": "TickTot"
-      },
-      {
-        "sourceId": "1723c3228787",
-        "projectSlug": "meetspot",
-        "name": "MeetSpot 聚点"
-      },
-      {
-        "sourceId": "f74643878433",
-        "projectSlug": "ai-amazing",
-        "name": "AI Amazing"
-      },
-      {
-        "sourceId": "37f86df2dc35",
-        "projectSlug": "bili-music",
-        "name": "bili-music"
-      },
-      {
-        "sourceId": "5eb648c6564d",
-        "projectSlug": "agents-sandbox",
-        "name": "Agents Sandbox"
-      },
-      {
-        "sourceId": "321401105ddf",
-        "projectSlug": "word-counter",
-        "name": "Word Counter - 字数统计工具"
-      },
-      {
-        "sourceId": "c7cce79a3cf5",
-        "projectSlug": "beautyface-ai",
-        "name": "Beautyface AI"
-      },
-      {
-        "sourceId": "f67d2ca821ef",
-        "projectSlug": "ai-onekit",
-        "name": "AI Onekit"
-      },
-      {
-        "sourceId": "84c562dcfea7",
-        "projectSlug": "gemini-watermark-remover",
-        "name": "Gemini Watermark remover"
-      },
-      {
-        "sourceId": "c3a32fbf97fa",
-        "projectSlug": "x-downloader",
-        "name": "x downloader"
-      },
-      {
-        "sourceId": "9c4525fcde98",
-        "projectSlug": "clarioxis",
-        "name": "Clarioxis"
-      },
-      {
-        "sourceId": "475a8c56e757",
-        "projectSlug": "project-2f23ee",
-        "name": "页面直达"
-      },
-      {
-        "sourceId": "170b435c52a1",
-        "projectSlug": "lyria-3-pro",
-        "name": "Lyria 3 Pro"
-      },
-      {
-        "sourceId": "91262728174f",
-        "projectSlug": "indieai-directory",
-        "name": "IndieAI Directory"
-      },
-      {
-        "sourceId": "9475a1e3971e",
-        "projectSlug": "image-to-3d",
-        "name": "Image To 3D"
-      },
-      {
-        "sourceId": "944e1a59c733",
-        "projectSlug": "ai-family-photo-generator",
-        "name": "AI Family Photo Generator"
-      },
-      {
-        "sourceId": "5cb8aef4dec3",
-        "projectSlug": "anycoding",
-        "name": "Anycoding"
-      },
-      {
-        "sourceId": "e7f035d94bfc",
-        "projectSlug": "mee-manga-translator",
-        "name": "Mee Manga Translator"
-      },
-      {
-        "sourceId": "f540da2ae226",
-        "projectSlug": "devintro-2-0",
-        "name": "DevIntro 2.0"
-      },
-      {
-        "sourceId": "43cfb212bd27",
-        "projectSlug": "nano-banana-2-pro",
-        "name": "Nano Banana 2 Pro"
-      },
-      {
-        "sourceId": "d6a085520769",
-        "projectSlug": "markdowntoword-pro",
-        "name": "MarkdownToWord.pro"
-      },
-      {
-        "sourceId": "e47c82d7fc61",
-        "projectSlug": "markdownconverter-pro",
-        "name": "MarkdownConverter.pro"
-      },
-      {
-        "sourceId": "5006b752e346",
-        "projectSlug": "dory",
-        "name": "Dory"
-      },
-      {
-        "sourceId": "c5672a562cd8",
-        "projectSlug": "teslyr",
-        "name": "TesLyr"
-      },
-      {
-        "sourceId": "99950df3921d",
-        "projectSlug": "uni-1",
-        "name": "UNI-1"
-      },
-      {
-        "sourceId": "f46b8691383c",
-        "projectSlug": "thumbnailmaker",
-        "name": "ThumbnailMaker"
-      },
-      {
-        "sourceId": "4fac5ebe2727",
-        "projectSlug": "ideafit",
-        "name": "IdeaFit"
-      },
-      {
-        "sourceId": "79e32f2e8ecc",
-        "projectSlug": "gingiris-growth-tools",
-        "name": "Gingiris Growth Tools"
-      },
-      {
-        "sourceId": "6885d8d7ee00",
-        "projectSlug": "tooluck-org",
-        "name": "Tooluck.org"
-      },
-      {
-        "sourceId": "64297c4dc308",
-        "projectSlug": "openilink-hub",
-        "name": "OpeniLink Hub"
-      },
-      {
-        "sourceId": "7c970d75f610",
-        "projectSlug": "ltools",
-        "name": "LTools"
-      },
-      {
-        "sourceId": "da4d3467ec48",
-        "projectSlug": "project-c93424",
-        "name": "工具导航站"
-      },
-      {
-        "sourceId": "6db01285f35e",
-        "projectSlug": "qwen-image-edit",
-        "name": "Qwen Image Edit"
-      },
-      {
-        "sourceId": "7d2eda336194",
-        "projectSlug": "isnapture",
-        "name": "iSnapture"
-      },
-      {
-        "sourceId": "297c63fe962e",
-        "projectSlug": "videoflux",
-        "name": "VideoFlux"
-      },
-      {
-        "sourceId": "2ca3a5be5856",
-        "projectSlug": "picspeak",
-        "name": "PicSpeak"
-      },
-      {
-        "sourceId": "0996099c8427",
-        "projectSlug": "movart-ai",
-        "name": "Movart.ai"
-      },
-      {
-        "sourceId": "806a15909bc2",
-        "projectSlug": "livetalk-translate",
-        "name": "LiveTalk Translate"
-      },
-      {
-        "sourceId": "7b630dff0410",
-        "projectSlug": "matchmytype",
-        "name": "MatchMyType"
-      },
-      {
-        "sourceId": "622e778ca26c",
-        "projectSlug": "chatbyok-com",
-        "name": "ChatBYOK.com"
-      },
-      {
-        "sourceId": "743e5716f654",
-        "projectSlug": "cchub",
-        "name": "CCHub"
-      },
-      {
-        "sourceId": "9020898f103b",
-        "projectSlug": "project-2a6067",
-        "name": "订阅宝"
-      },
-      {
-        "sourceId": "edbea49b4089",
-        "projectSlug": "project-c57bc3",
-        "name": "重要日子"
-      },
-      {
-        "sourceId": "f95855cdb4ac",
-        "projectSlug": "reelsmakerai",
-        "name": "ReelsMakerAI"
-      },
-      {
-        "sourceId": "40fe1db215c5",
-        "projectSlug": "animegen-40fe1d",
-        "name": "AnimeGen"
-      },
-      {
-        "sourceId": "95cde34632d5",
-        "projectSlug": "scriptmind",
-        "name": "ScriptMind"
-      },
-      {
-        "sourceId": "b5d280288032",
-        "projectSlug": "project-9f633c",
-        "name": "漫游中国指南"
-      },
-      {
-        "sourceId": "9d9dfbec7cb2",
-        "projectSlug": "readmenuai",
-        "name": "ReadMenuAi"
-      },
-      {
-        "sourceId": "b3359113b610",
-        "projectSlug": "snapimg",
-        "name": "SnapImg"
-      },
-      {
-        "sourceId": "31d76fcf2185",
-        "projectSlug": "whitescreen-space",
-        "name": "WhiteScreen.Space"
-      },
-      {
-        "sourceId": "3683ab38bdc7",
-        "projectSlug": "voice-to-instrument",
-        "name": "Voice to Instrument"
-      },
-      {
-        "sourceId": "b0d5fb95592b",
-        "projectSlug": "mydirs",
-        "name": "Mydirs"
-      },
-      {
-        "sourceId": "9274fba4c7d0",
-        "projectSlug": "cat-names",
-        "name": "cat names"
-      },
-      {
-        "sourceId": "9ed2b7af929e",
-        "projectSlug": "socialplugarchive-com",
-        "name": "socialplugarchive.com"
-      },
-      {
-        "sourceId": "e9062d609a27",
-        "projectSlug": "extension",
-        "name": "Extension聚合平台"
-      },
-      {
-        "sourceId": "172f7c1ae2f3",
-        "projectSlug": "photo-animate-ai",
-        "name": "Photo Animate AI"
-      },
-      {
-        "sourceId": "2611eb38d69e",
-        "projectSlug": "imageminify",
-        "name": "ImageMinify"
-      },
-      {
-        "sourceId": "3e4a5b200342",
-        "projectSlug": "mpeg-to-mp3",
-        "name": "mpeg to mp3"
-      },
-      {
-        "sourceId": "b0f55793909a",
-        "projectSlug": "wmhub",
-        "name": "WMHub"
-      },
-      {
-        "sourceId": "076882cdf3af",
-        "projectSlug": "parseword",
-        "name": "Parseword"
-      },
-      {
-        "sourceId": "69be99d9888c",
-        "projectSlug": "deep-nostalgia-ai",
-        "name": "Deep Nostalgia AI"
-      },
-      {
-        "sourceId": "01924f5d6721",
-        "projectSlug": "hagicode",
-        "name": "Hagicode"
-      },
-      {
-        "sourceId": "c20382ab8d17",
-        "projectSlug": "project-f0a267",
-        "name": "地理占星工具"
-      },
-      {
-        "sourceId": "df66248be8d8",
-        "projectSlug": "bookletai-df6624",
-        "name": "BookletAI"
-      },
-      {
-        "sourceId": "a3a92e1606c1",
-        "projectSlug": "image-to-video-ai",
-        "name": "Image to Video AI"
-      },
-      {
-        "sourceId": "178489445885",
-        "projectSlug": "markdown-to-pdf-bot",
-        "name": "Markdown to PDF Bot"
-      },
-      {
-        "sourceId": "d5eefd46f909",
-        "projectSlug": "kling-motion-control",
-        "name": "Kling Motion Control"
-      },
-      {
-        "sourceId": "0f093bb94b02",
-        "projectSlug": "maclaunchpads-macos-26",
-        "name": "macLaunchpads macOS 26 的最佳启动台替代品"
-      },
-      {
-        "sourceId": "e3aec778a2a7",
-        "projectSlug": "outfitswap-studio",
-        "name": "OutfitSwap Studio"
-      },
-      {
-        "sourceId": "cd7fd2b8bc0e",
-        "projectSlug": "vibe-video",
-        "name": "Vibe Video"
-      },
-      {
-        "sourceId": "3bffc3c20d01",
-        "projectSlug": "project-196e11",
-        "name": "红糖云服"
-      },
-      {
-        "sourceId": "cd407a56a92e",
-        "projectSlug": "ai-lipsync",
-        "name": "AI LipSync"
-      },
-      {
-        "sourceId": "df66248be8d8",
-        "projectSlug": "bookletai-df6624",
-        "name": "BookletAI"
-      },
-      {
-        "sourceId": "97102aec0a74",
-        "projectSlug": "project-dfc594",
-        "name": "表极客手表应用商店"
-      },
-      {
-        "sourceId": "a801c08105f9",
-        "projectSlug": "fillpdffromexcel",
-        "name": "FillPDFfromExcel"
-      },
-      {
-        "sourceId": "e90f9062fb50",
-        "projectSlug": "kling",
-        "name": "kling"
-      },
-      {
-        "sourceId": "c2b1aaf129f2",
-        "projectSlug": "tradesignal",
-        "name": "交易信标 | TradeSignal"
-      },
-      {
-        "sourceId": "3639a871af7e",
-        "projectSlug": "ai-3639a8",
-        "name": "AI 产品全球发布行动指南"
-      },
-      {
-        "sourceId": "d99a73d6690e",
-        "projectSlug": "b2b",
-        "name": "B2B 产品增长指南"
-      },
-      {
-        "sourceId": "875fec319260",
-        "projectSlug": "project-aba235",
-        "name": "开源项目发布整合营销手册"
-      },
-      {
-        "sourceId": "e4482e7b70ff",
-        "projectSlug": "maketimestamp",
-        "name": "MakeTimestamp"
-      },
-      {
-        "sourceId": "d7064a520363",
-        "projectSlug": "videodance",
-        "name": "Videodance"
-      },
-      {
-        "sourceId": "4fb4b580e48f",
-        "projectSlug": "twittetize",
-        "name": "twittetize"
-      },
-      {
-        "sourceId": "c614349dbb1e",
-        "projectSlug": "saastool-site",
-        "name": "SaaSTool.site"
-      },
-      {
-        "sourceId": "92fda19a0806",
-        "projectSlug": "aitrendingprompt",
-        "name": "AITrendingPrompt"
-      },
-      {
-        "sourceId": "fac68351373a",
-        "projectSlug": "emojifinder-cc",
-        "name": "EmojiFinder.cc"
-      },
-      {
-        "sourceId": "29592502d02e",
-        "projectSlug": "pixalice",
-        "name": "Pixalice"
-      },
-      {
-        "sourceId": "e091cc1bba69",
-        "projectSlug": "rhythm",
-        "name": "Rhythm (聆声)"
-      },
-      {
-        "sourceId": "0cb205a68de1",
-        "projectSlug": "nano-banana-2",
-        "name": "Nano Banana 2"
-      },
-      {
-        "sourceId": "5f59f6ab472b",
-        "projectSlug": "nano-banana2",
-        "name": "nano banana2"
-      },
-      {
-        "sourceId": "2c6ff109b4e6",
-        "projectSlug": "aihugvideo-app",
-        "name": "aihugvideo.app"
-      },
-      {
-        "sourceId": "6ebe6a9e7d17",
-        "projectSlug": "sonicker-6ebe6a",
-        "name": "Sonicker"
-      },
-      {
-        "sourceId": "3da8c4937316",
-        "projectSlug": "nano-banana-ai",
-        "name": "Nano Banana AI"
-      },
-      {
-        "sourceId": "4d5be0ce4861",
-        "projectSlug": "shopai",
-        "name": "ShopAI"
-      },
-      {
-        "sourceId": "955115be1da5",
-        "projectSlug": "seedance-2-pro",
-        "name": "Seedance 2 Pro"
-      },
-      {
-        "sourceId": "64914e39348e",
-        "projectSlug": "speakoala",
-        "name": "Speakoala"
-      },
-      {
-        "sourceId": "121c992ff32b",
-        "projectSlug": "dingtou-app",
-        "name": "DingTou APP"
-      },
-      {
-        "sourceId": "c5d1bc1f1700",
-        "projectSlug": "project-0bd7f8",
-        "name": "打字鸭"
-      },
-      {
-        "sourceId": "e1e05673bb1a",
-        "projectSlug": "memotune",
-        "name": "MemoTune"
-      },
-      {
-        "sourceId": "6ebe6a9e7d17",
-        "projectSlug": "sonicker-6ebe6a",
-        "name": "Sonicker"
-      },
-      {
-        "sourceId": "a34cc5f70335",
-        "projectSlug": "un",
-        "name": "UN招聘网"
-      },
-      {
-        "sourceId": "5fd4c1f64168",
-        "projectSlug": "seadance-2-0-ai",
-        "name": "Seadance 2.0 AI"
-      },
-      {
-        "sourceId": "0a2c3160f1b1",
-        "projectSlug": "leafresume",
-        "name": "LeafResume"
-      },
-      {
-        "sourceId": "d87cfd87e867",
-        "projectSlug": "pinpoint-answer-today",
-        "name": "Pinpoint Answer Today"
-      },
-      {
-        "sourceId": "6e54152a8b4c",
-        "projectSlug": "svgview",
-        "name": "SVGView"
-      },
-      {
-        "sourceId": "271a7411d563",
-        "projectSlug": "newtool-site",
-        "name": "NewTool.site"
-      },
-      {
-        "sourceId": "a5fe49af7559",
-        "projectSlug": "kidblocker",
-        "name": "KidBlocker"
-      },
-      {
-        "sourceId": "61bd385a34a3",
-        "projectSlug": "gliss",
-        "name": "Gliss"
-      },
-      {
-        "sourceId": "b59dde1b9d5c",
-        "projectSlug": "download-pilot",
-        "name": "Download Pilot - 自动整理下载 + 智能命名插件"
-      },
-      {
-        "sourceId": "f9532698b475",
-        "projectSlug": "reloop-ai-ios",
-        "name": "Reloop - AI 转录英语，日语，韩语，法语，德语等(iOS)"
-      },
-      {
-        "sourceId": "7f75315e5250",
-        "projectSlug": "facefinder",
-        "name": "FaceFinder"
-      },
-      {
-        "sourceId": "3e21b34c8799",
-        "projectSlug": "seadance-ai",
-        "name": "Seadance AI"
-      },
-      {
-        "sourceId": "2d023f6604a9",
-        "projectSlug": "project-96d889",
-        "name": "粵語拼音網"
-      },
-      {
-        "sourceId": "beb93f09cbda",
-        "projectSlug": "motionseed",
-        "name": "MotionSeed"
-      },
-      {
-        "sourceId": "418258fb11ec",
-        "projectSlug": "graffiti-generator",
-        "name": "Graffiti Generator"
-      },
-      {
-        "sourceId": "5c22e6e081ac",
-        "projectSlug": "floatmemo",
-        "name": "FloatMemo 状态栏小本本"
-      },
-      {
-        "sourceId": "8d76ee949c14",
-        "projectSlug": "novaimage",
-        "name": "NovaImage"
-      },
-      {
-        "sourceId": "d5813762e1fd",
-        "projectSlug": "seedance-2-0-d58137",
-        "name": "Seedance 2.0"
-      },
-      {
-        "sourceId": "758b00fd50dc",
-        "projectSlug": "steamvai-758b00",
-        "name": "steamvai"
-      },
-      {
-        "sourceId": "6301f31f4a1d",
-        "projectSlug": "omniconvert",
-        "name": "OmniConvert"
-      },
-      {
-        "sourceId": "66c2e99cbcea",
-        "projectSlug": "groask",
-        "name": "GroAsk"
-      },
-      {
-        "sourceId": "758b00fd50dc",
-        "projectSlug": "steamvai-758b00",
-        "name": "steamvai"
-      },
-      {
-        "sourceId": "33a3d289d4e2",
-        "projectSlug": "cookllm",
-        "name": "CookLLM"
-      },
-      {
-        "sourceId": "f39b609864d4",
-        "projectSlug": "seedance-2-0-video",
-        "name": "Seedance 2.0 Video"
-      },
-      {
-        "sourceId": "120fdc4d6dc3",
-        "projectSlug": "imagedescriber",
-        "name": "ImageDescriber"
-      },
-      {
-        "sourceId": "39baed2b5176",
-        "projectSlug": "seedance-2-0-39baed",
-        "name": "Seedance 2.0"
-      },
-      {
-        "sourceId": "ab440dec8c5c",
-        "projectSlug": "visionchat-app",
-        "name": "visionchat.app"
-      },
-      {
-        "sourceId": "795c6446294f",
-        "projectSlug": "print-pdf-tool",
-        "name": "Print PDF Tool"
-      },
-      {
-        "sourceId": "e02c9f75fedc",
-        "projectSlug": "storyship",
-        "name": "Storyship"
-      },
-      {
-        "sourceId": "e342f791b020",
-        "projectSlug": "video-watermark-remover",
-        "name": "Video watermark remover"
-      },
-      {
-        "sourceId": "3fa26d05b08a",
-        "projectSlug": "create-a-caricature-of-me",
-        "name": "Create a Caricature of Me"
-      },
-      {
-        "sourceId": "618fa8cbd657",
-        "projectSlug": "seedance2-0",
-        "name": "seedance2.0"
-      },
-      {
-        "sourceId": "c3fdbb1f91ef",
-        "projectSlug": "openclaw-skills",
-        "name": "OpenClaw Skills"
-      },
-      {
-        "sourceId": "370c87c768a3",
-        "projectSlug": "heic-jpg",
-        "name": "HEIC转JPG"
-      },
-      {
-        "sourceId": "84bcb2e813f7",
-        "projectSlug": "hide-reader",
-        "name": "Hide Reader (微软商店链接)"
-      },
-      {
-        "sourceId": "f33eca6d1bef",
-        "projectSlug": "yt2sub-youtube",
-        "name": "YT2Sub - YouTube 字幕提取下载工具"
-      },
-      {
-        "sourceId": "443f6e9dec69",
-        "projectSlug": "owl",
-        "name": "Owl 猫头鹰"
-      },
-      {
-        "sourceId": "5336a3b82675",
-        "projectSlug": "fluxchat",
-        "name": "fluxchat"
-      },
-      {
-        "sourceId": "1e71e7da8c82",
-        "projectSlug": "ai-1e71e7",
-        "name": "AI人生系统"
-      },
-      {
-        "sourceId": "d515966297ee",
-        "projectSlug": "nng",
-        "name": "NNG"
-      },
-      {
-        "sourceId": "c9881bfed378",
-        "projectSlug": "appiconkitchen",
-        "name": "AppIconKitchen"
-      },
-      {
-        "sourceId": "8efa5f2332b0",
-        "projectSlug": "project-1b1aee",
-        "name": "家电耗电量计算器"
-      },
-      {
-        "sourceId": "f566cb7a6a62",
-        "projectSlug": "us-address-generator-f566cb",
-        "name": "US Address Generator"
-      },
-      {
-        "sourceId": "816f80cb7f0a",
-        "projectSlug": "takescreen",
-        "name": "TakeScreen"
-      },
-      {
-        "sourceId": "f566cb7a6a62",
-        "projectSlug": "us-address-generator-f566cb",
-        "name": "US Address Generator"
-      },
-      {
-        "sourceId": "4f2f24958f88",
-        "projectSlug": "moyea-streaming-video-recorder",
-        "name": "Moyea Streaming Video Recorder"
-      },
-      {
-        "sourceId": "5c3b73e4418b",
-        "projectSlug": "picturekit",
-        "name": "PictureKit"
-      },
-      {
-        "sourceId": "3ac6377bc16d",
-        "projectSlug": "translategemmabot",
-        "name": "TranslateGemmaBot"
-      },
-      {
-        "sourceId": "b56d9d8ee51f",
-        "projectSlug": "osint-tools",
-        "name": "OSINT Tools"
-      },
-      {
-        "sourceId": "6564ed3e64f1",
-        "projectSlug": "upx-cli",
-        "name": "upx-cli"
-      },
-      {
-        "sourceId": "8aaf4c434e96",
-        "projectSlug": "heic-to-png",
-        "name": "Heic To Png"
-      },
-      {
-        "sourceId": "6d8b322ad6ca",
-        "projectSlug": "cutewallpaper-site",
-        "name": "CuteWallpaper.site"
-      },
-      {
-        "sourceId": "32a3c7aac913",
-        "projectSlug": "ai-just-better",
-        "name": "AI Just Better"
-      },
-      {
-        "sourceId": "fa32fa496152",
-        "projectSlug": "onelook",
-        "name": "OneLook"
-      },
-      {
-        "sourceId": "c34fac585e6b",
-        "projectSlug": "sam-3d",
-        "name": "SAM 3D"
-      },
-      {
-        "sourceId": "ed9ea70c7683",
-        "projectSlug": "2d-3d",
-        "name": "2d & 3d 文件格式转换器"
-      },
-      {
-        "sourceId": "c1cc2ae248eb",
-        "projectSlug": "dicom-to-stl",
-        "name": "dicom to stl"
-      },
-      {
-        "sourceId": "f70e3027d182",
-        "projectSlug": "hunt0-ship-early-hunt-early",
-        "name": "HUNT0 - Ship Early. Hunt Early"
-      },
-      {
-        "sourceId": "00bfc939cd70",
-        "projectSlug": "agent-claude-code-skills",
-        "name": "Agent – Claude Code skills 精选导航站"
-      },
-      {
-        "sourceId": "b87e657740c4",
-        "projectSlug": "fastscribe",
-        "name": "FastScribe"
-      },
-      {
-        "sourceId": "864e6cf47eef",
-        "projectSlug": "mp3-to-text-txt-srt-converter",
-        "name": "MP3 to Text, TXT & SRT Converter"
       },
       {
         "sourceId": "f0564392e9c3",
